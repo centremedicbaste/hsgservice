@@ -1,0 +1,27 @@
+src/_data/global.json
+  s_30a9190a4750ad::t_8adeef17d1bd28 17,20,30-44
+src/_includes/banner.njk
+  s_30a9190a4750ad::t_32a042930777f0 17-23
+src/_includes/contacta.njk
+  s_30a9190a4750ad::t_db5e23ff7f26ea 45-49
+src/_includes/footer.njk
+  s_30a9190a4750ad::t_c60109c79da874 14-16
+src/pages/gracias.njk
+  s_30a9190a4750ad::t_d3b1111839b439 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "20a7ee8f88b91f873e5c47aa9310b0ce459f5262",
+  "prompts": {},
+  "sessions": {
+    "s_30a9190a4750ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2509e210-b83e-4c56-a599-f5982f932437",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
