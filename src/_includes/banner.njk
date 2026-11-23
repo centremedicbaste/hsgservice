@@ -14,8 +14,13 @@
 
         <ul class="list-plain mt-6 t-small">
           <li><a href="mailto:{{ global.email }}">{{ global.email }}</a></li>
-          <li>M. <a href="tel:+34637764576">637 76 45 76</a></li>
-          <li>T. <a href="tel:+34936612492">93 661 24 92</a></li>
+          {# El comercial primero y solo: es el numero al que queremos que
+             llamen para pedir informacion. Los otros dos van juntos en la
+             linea de abajo, que es donde mira quien ya nos conoce. Salen de
+             global.json para que no vuelvan a escribirse en cada plantilla. #}
+          <li>Comercial <a href="tel:{{ global.telefonos.comercial.tel }}">{{ global.telefonos.comercial.texto }}</a></li>
+          <li>Oficina <a href="tel:{{ global.telefonos.oficina.tel }}">{{ global.telefonos.oficina.texto }}</a>
+              · <a href="tel:{{ global.telefonos.fijo.tel }}">{{ global.telefonos.fijo.texto }}</a></li>
         </ul>
       </div>
 

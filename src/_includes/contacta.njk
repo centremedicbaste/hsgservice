@@ -42,8 +42,11 @@ eleventyComputed:
       <div>
         <h2 class="t-h4">Teléfonos</h2>
         <p class="t-small mt-4">
-          <a href="tel:+34936612492">93 661 24 92</a><br>
-          <a href="tel:+34637764576">637 764 576</a>
+          <strong>Comercial</strong><br>
+          <a href="tel:{{ global.telefonos.comercial.tel }}">{{ global.telefonos.comercial.texto }}</a><br><br>
+          <strong>Oficina</strong><br>
+          <a href="tel:{{ global.telefonos.oficina.tel }}">{{ global.telefonos.oficina.texto }}</a><br>
+          <a href="tel:{{ global.telefonos.fijo.tel }}">{{ global.telefonos.fijo.texto }}</a>
         </p>
       </div>
     </div>

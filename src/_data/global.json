@@ -14,10 +14,10 @@
   "empresa_legal": "JM CHAVARRIA SL",
   "empresa_corto": "JM CHAVARRIA SL",
   "website": "https://hsgservice.es",
-  "telefono": " +34637764576",
+  "telefono": " +34620405557",
   "empresa_dni": "B63395933",
   "email": "info@hsgservice.es",
-  "whatsapp": "+34637764576",
+  "whatsapp": "+34620405557",
   "seo_title": "HSG Service | Plataforma de servicios para clínicas dentales",
   "seo_description": "HSG Service une a clínicas dentales y estéticas para que accedan a mejores precios en financiación, material, maquinaria, implantes y formación.",
   "direction": "  Av. Diagonal, 442, 3º 2ª, Eixample, 08037 Barcelona",
@@ -27,5 +27,19 @@
   "social_linkedin": " https://www.linkedin.com/",
   "social_youtube": "https://www.youtube.com/",
   "social_instagram": "https://www.instagram.com/",
-  "empresa_copyright": "HSG Service | Servicios para clínicas dentales y estética"
+  "empresa_copyright": "HSG Service | Servicios para clínicas dentales y estética",
+  "telefonos": {
+    "comercial": {
+      "tel": "+34620405557",
+      "texto": "620 405 557"
+    },
+    "oficina": {
+      "tel": "+34637764576",
+      "texto": "637 764 576"
+    },
+    "fijo": {
+      "tel": "+34936612492",
+      "texto": "93 661 24 92"
+    }
+  }
 }
