@@ -1,0 +1,21 @@
+.eleventy.js
+  s_c8ccc56d24099f::t_41649a5be03751 24
+src/53da5864ad133ed4140cf1eb84f7a6d1.txt
+  s_c8ccc56d24099f::t_ee2b5bb0d17924 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eaa823d9213657d82be0285d084765c0bb63f7bd",
+  "prompts": {},
+  "sessions": {
+    "s_c8ccc56d24099f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13dfdffa-9fbd-46fd-8d7f-105061fd01d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
