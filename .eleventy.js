@@ -21,6 +21,7 @@ const mdAnchorOpts = {
 };
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./src/assets");
+  eleventyConfig.addPassthroughCopy("src/53da5864ad133ed4140cf1eb84f7a6d1.txt"); // IndexNow (pekeseo)
   eleventyConfig.addPassthroughCopy("src/site.webmanifest");
   eleventyConfig.addPassthroughCopy("src/_redirects");
   eleventyConfig.addPassthroughCopy("src/_headers");
