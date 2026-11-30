@@ -1,0 +1,37 @@
+n8n/README.md
+  s_bd1e1f0f0d8e38::t_7ff253f3093370 63-66,70-73
+n8n/hsg-alta-1-crear.json
+  s_bd1e1f0f0d8e38::t_997b3b8c3d9613 25
+src/_includes/banner.njk
+  s_bd1e1f0f0d8e38::t_5be04f5994e4af 35-39
+src/_includes/base.njk
+  s_bd1e1f0f0d8e38::t_544913c9ed4ec1 230
+src/_includes/origen-lead.njk
+  s_37481f0ca88c58::t_46318f46f4a12b 1-82
+src/assets/js/alta.js
+  s_bd1e1f0f0d8e38::t_3222baf61ac082 208-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d89ceb7ca48ce6098776cf74dbd7da045a5d4243",
+  "prompts": {},
+  "sessions": {
+    "s_37481f0ca88c58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fe28b6d4-4ba6-4578-836f-6cfaa9a93c33",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    },
+    "s_bd1e1f0f0d8e38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24fd6dc4-56b1-4747-8cbc-a3e2b85b6cc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
