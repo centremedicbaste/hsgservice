@@ -55,7 +55,7 @@ Es el indicador de la salud comercial de tu clínica. Si es baja, estás pagando
 Las dos palancas para subirla:
 
 - **[Un protocolo de primera visita](/blog/protocolo-primera-visita-dental/)** que todo el equipo siga igual.
-- **[Financiación](/financiacion-para-clinicas/) lista y tramitable en el momento**: el paciente decide sobre la cuota, no sobre el importe total.
+- **[Financiación de pacientes](/financiacion-para-clinicas/) lista y tramitable en el momento**: el paciente decide sobre la cuota, no sobre el importe total.
 
 Mide también **por qué** no se acepta. "Es caro" casi nunca es la razón real; suele ser falta de comprensión o de confianza.
 

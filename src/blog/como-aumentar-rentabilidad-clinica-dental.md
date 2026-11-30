@@ -38,7 +38,7 @@ Comprando a través de una [central de compras dental](/blog/central-de-compras-
 
 ### 2. Ofrece financiación a tus pacientes
 
-Un presupuesto alto es la principal causa de rechazo de tratamientos. Ofrecer [financiación](/financiacion-para-clinicas/) flexible —de 3 a 72 meses— convierte un «me lo pensaré» en un sí, porque cambia la pregunta: el paciente deja de decidir sobre el importe total y pasa a decidir sobre una cuota mensual.
+Un presupuesto alto es la principal causa de rechazo de tratamientos. Ofrecer [tratamientos dentales a plazos](/financiacion-para-clinicas/) —de 3 a 72 meses— convierte un «me lo pensaré» en un sí, porque cambia la pregunta: el paciente deja de decidir sobre el importe total y pasa a decidir sobre una cuota mensual.
 
 Aumenta la aceptación sin que la clínica asuma el riesgo de impago y sin bajar precios, que es la alternativa habitual y mucho peor. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) está el detalle de cómo presentarla.
 

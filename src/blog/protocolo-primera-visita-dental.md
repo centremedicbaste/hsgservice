@@ -66,7 +66,7 @@ Aquí se pierde la mayoría de los casos. Tres reglas:
 
 1. **Nunca dejes el precio para el final por email.** Se presenta en la visita, en persona.
 2. **Traduce el importe a cuota mensual.** El paciente decide sobre la cuota, no sobre el total.
-3. **Ten la [financiación](/financiacion-para-clinicas/) preparada y tramitable en el momento.** Si el paciente tiene que "pensárselo" e ir al banco, lo has perdido.
+3. **Ten la [financiación para pacientes](/financiacion-para-clinicas/) preparada y tramitable en el momento.** Si el paciente tiene que "pensárselo" e ir al banco, lo has perdido.
 
 ### Fase 7 — El seguimiento de las visitas sin cierre
 

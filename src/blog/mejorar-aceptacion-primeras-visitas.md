@@ -50,7 +50,7 @@ Y preséntalo completo. Fraccionar el plan «para que no se asuste» parece prud
 
 ### 4. Traduce el presupuesto a cuota mensual
 
-Ten la [financiación](/financiacion-para-clinicas/) preparada y presenta el importe como una cuota asumible. Es una de las formas más eficaces de evitar el rechazo por precio, y funciona mejor cuando se ofrece de forma sistemática, no solo cuando el paciente protesta. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) entramos en el detalle.
+Ten la [financiación de pacientes dentales](/financiacion-para-clinicas/) preparada y presenta el importe como una cuota asumible. Es una de las formas más eficaces de evitar el rechazo por precio, y funciona mejor cuando se ofrece de forma sistemática, no solo cuando el paciente protesta. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) entramos en el detalle.
 
 ### 5. Implica a todo el equipo
 
