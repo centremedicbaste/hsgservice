@@ -48,3 +48,8 @@
 # el navegador del visitante durante un año.
 /assets/js/*
   Cache-Control: public, max-age=31536000, immutable
+
+# llms.txt: resumen del sitio para asistentes de IA. Con el charset explícito
+# para que las tildes no lleguen rotas.
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
