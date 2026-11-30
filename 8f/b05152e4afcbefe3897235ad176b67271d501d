@@ -1,0 +1,21 @@
+src/_headers
+  s_bd1e1f0f0d8e38::t_713ecd1a65b545 51-55
+src/llms.njk
+  s_bd1e1f0f0d8e38::t_fccaf866088d53 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8fb05152e4afcbefe3897235ad176b67271d501d",
+  "prompts": {},
+  "sessions": {
+    "s_bd1e1f0f0d8e38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24fd6dc4-56b1-4747-8cbc-a3e2b85b6cc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
