@@ -1,0 +1,82 @@
+{# ── De dónde viene el lead ──────────────────────────────────────────────
+   Rellena en todos los formularios tres campos ocultos que lee pekeseo:
+
+     pagina-origen   URL de la página por la que entró el visitante
+     origen-canal    instagram_ads | instagram | google_ads | google | web
+     origen-campana  utm_campaign (+ utm_content) o, sin UTM, el dominio que
+                     lo mandó
+
+   Mismo mecanismo que guilemany.com. Se queda con la PRIMERA página de la
+   visita, que es la que lo trajo: si luego navega, el origen no se pisa.
+
+   Netlify Forms solo guarda los campos declarados en el HTML publicado y tira
+   los que añade JavaScript después, así que los tres van escritos en el
+   formulario (banner.njk). pagina-origen sale ya rellena del build con la
+   página del formulario, por si el navegador no ejecuta este script.
+
+   No es el mismo dato que atribucion.njk: aquel lo lee measurement.js para
+   GA4 y es idéntico en las tres webs del grupo; este es el que viaja con el
+   lead hasta pekeseo. #}
+<script>
+(function () {
+  var CLAVE = 'hsg-origen';
+  var o = null;
+  try { o = JSON.parse(sessionStorage.getItem(CLAVE) || 'null'); } catch (e) {}
+
+  if (!o) {
+    var p = new URLSearchParams(location.search);
+    var g = function (k) { return (p.get(k) || '').toLowerCase().trim(); };
+    var fuente = g('utm_source'), medio = g('utm_medium');
+    var dePago = Boolean(p.get('fbclid')) || /cpc|ppc|paid|ads|paid_social/.test(medio);
+    var refe = '';
+    try { refe = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) {}
+    // Moverse por la propia web no es venir de ningún sitio
+    if (refe === location.hostname.replace(/^www\./, '')) refe = '';
+    // El navegador de Instagram no siempre manda referente
+    var appInstagram = /Instagram/.test(navigator.userAgent || '');
+
+    var canal =
+        /instagram|^ig$/.test(fuente)             ? (dePago ? 'instagram_ads' : 'instagram')
+      : /facebook|^fb$|meta/.test(fuente)         ? (dePago ? 'instagram_ads' : 'instagram')
+      : /google/.test(fuente)                     ? (dePago || p.get('gclid') ? 'google_ads' : 'google')
+      : p.get('gclid')                            ? 'google_ads'
+      : p.get('fbclid')                           ? 'instagram_ads'
+      : fuente                                    ? 'web'
+      : /instagram|facebook/.test(refe)           ? 'instagram'
+      : /google/.test(refe)                       ? 'google'
+      : /bing|duckduckgo|ecosia|yahoo|brave/.test(refe) ? 'google'
+      : appInstagram                              ? 'instagram'
+      : 'web';
+
+    var campana = [g('utm_campaign'), g('utm_content')].filter(Boolean).join(' · ') ||
+                  (refe && !fuente ? refe : '');
+
+    o = {
+      canal: canal,
+      campana: campana.slice(0, 160),
+      pagina: (location.origin + location.pathname).slice(0, 300)
+    };
+    try { sessionStorage.setItem(CLAVE, JSON.stringify(o)); } catch (e) {}
+  }
+
+  // Para los formularios que no son de Netlify (el alta va por fetch a n8n)
+  window.hsgOrigen = o;
+
+  document.querySelectorAll('form').forEach(function (f) {
+    if (!f.querySelector('input[name="form-name"]')) return;
+    var pon = function (nombre, valor) {
+      if (!valor) return;
+      var i = f.querySelector('[name="' + nombre + '"]');
+      if (!i) {
+        i = document.createElement('input');
+        i.type = 'hidden'; i.name = nombre;
+        f.appendChild(i);
+      }
+      i.value = valor;
+    };
+    pon('pagina-origen', o.pagina);
+    pon('origen-canal', o.canal);
+    pon('origen-campana', o.campana);
+  });
+})();
+</script>

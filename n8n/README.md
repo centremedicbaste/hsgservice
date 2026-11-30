@@ -60,9 +60,16 @@ Crea el expediente. Cuerpo JSON:
   "nif": "...",
   "localidad": "...",
   "email": "...",
-  "telefono": "..."
+  "telefono": "...",
+  "pagina-origen": "https://hsgservice.es/financiacion-para-clinicas/",
+  "origen-canal": "google",
+  "origen-campana": ""
 }
 ```
+
+Los tres últimos son opcionales: de dónde vino el socio (página de entrada,
+canal `instagram_ads | instagram | google_ads | google | web` y campaña). Los
+calcula `src/_includes/origen-lead.njk`, igual que en el formulario de contacto.
 
 Respuesta esperada:
 

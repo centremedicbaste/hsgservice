@@ -205,6 +205,11 @@
         ? form.querySelector('input[name="tipo"]:checked').value
         : el.value.trim();
     });
+    // Origen del lead (origen-lead.njk), igual que en el formulario de contacto
+    var o = window.hsgOrigen || {};
+    if (o.pagina) datos["pagina-origen"] = o.pagina;
+    if (o.canal) datos["origen-canal"] = o.canal;
+    if (o.campana) datos["origen-campana"] = o.campana;
 
     fetch(API + "/hsg-alta-crear", {
       method: "POST",

@@ -32,6 +32,11 @@
               data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="contactformulario">
           <p hidden><label>No rellenar: <input name="bot-field"></label></p>
+          {# Origen del lead para pekeseo: los rellena origen-lead.njk. Tienen
+             que estar escritos aquí o Netlify Forms los descarta. #}
+          <input type="hidden" name="pagina-origen" value="{{ global.website }}{{ page.url }}">
+          <input type="hidden" name="origen-canal" value="">
+          <input type="hidden" name="origen-campana" value="">
 
           <div class="field">
             <label for="nombre">Nombre</label>
