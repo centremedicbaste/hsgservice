@@ -1,0 +1,31 @@
+src/blog/como-aumentar-rentabilidad-clinica-dental.md
+  s_bd1e1f0f0d8e38::t_52948c5ebc6813 41
+src/blog/escaner-intraoral-clinica-dental.md
+  s_bd1e1f0f0d8e38::t_535423d8bd64ba 77
+src/blog/financiar-tratamientos-dentales-pacientes.md
+  s_bd1e1f0f0d8e38::t_5cd400b70a17ba 27
+src/blog/kpis-clinica-dental.md
+  s_bd1e1f0f0d8e38::t_4a9c42cb866fd6 58
+src/blog/mejorar-aceptacion-primeras-visitas.md
+  s_bd1e1f0f0d8e38::t_de11de8a82789a 53
+src/blog/protocolo-primera-visita-dental.md
+  s_bd1e1f0f0d8e38::t_172d0ee908a2ab 69
+src/pages/financiacion-clinicas.njk
+  s_bd1e1f0f0d8e38::t_ebb006b81bce5b 3-4,15-17,29-32,58-87,441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "681b96f6f0f1222fd2f05d9708efbdb7d02ceee1",
+  "prompts": {},
+  "sessions": {
+    "s_bd1e1f0f0d8e38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24fd6dc4-56b1-4747-8cbc-a3e2b85b6cc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
