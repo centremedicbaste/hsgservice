@@ -54,4 +54,4 @@ Hoy los **odontólogos y directores de clínica** no solo deben dominar las últ
 
 {% br %}
 
-> 📖 Artículo relacionado: [Cómo mejorar la aceptación de primeras visitas en tu clínica](/blog/mejorar-aceptacion-primeras-visitas/)
+> 📖 Guías relacionadas: [cómo mejorar la rentabilidad de una clínica dental](/blog/como-aumentar-rentabilidad-clinica-dental/), [cómo aumentar las primeras visitas](/blog/como-aumentar-primeras-visitas-clinica-dental/) y [cómo mejorar la aceptación de primeras visitas](/blog/mejorar-aceptacion-primeras-visitas/).
