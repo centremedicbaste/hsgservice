@@ -2,13 +2,15 @@
 title: "Cómo aumentar la rentabilidad de una clínica dental: 7 estrategias"
 subtitle: Estrategias prácticas para mejorar el margen de tu clínica
 date: 2026-06-10
-description: "7 estrategias reales para aumentar la rentabilidad de tu clínica dental: reducir costes de material, financiar pacientes y mejorar la aceptación."
+description: "Cómo mejorar la rentabilidad de una clínica dental: 7 estrategias para reducir el coste de material, financiar a pacientes y aceptar más presupuestos."
 eleventyComputed:
-  metaTitle: "Rentabilidad de una clínica dental: 7 estrategias"
+  metaTitle: "Cómo mejorar la rentabilidad de una clínica dental"
 image: /assets/static/ilustraciones/rentabilidad.webp
 imageAlt: Monedas apiladas y una flecha al alza junto a un diente
 categoria: Gestión dental
 faq:
+  - q: "¿Cómo se mejora la rentabilidad de una clínica?"
+    a: "Actuando sobre los dos lados de la cuenta. Por el de los costes, comprando mejor el material y los implantes, por ejemplo a través de una central de compras. Por el de los ingresos, aceptando más presupuestos con un buen protocolo de primera visita y con financiación para los pacientes, y reactivando a los que no han vuelto. Todo ello medido con unos pocos indicadores: coste de material sobre facturación, tasa de aceptación, ticket medio y ocupación de agenda."
   - q: "¿Por qué mi clínica factura más cada año y gana lo mismo?"
     a: "Es el patrón más repetido del sector, y casi siempre responde a lo mismo: los costes crecen al ritmo de la facturación porque nadie los revisa. Material, laboratorio, nóminas y suministros suben solos; el precio de los tratamientos, no. Facturar más sin revisar la estructura de costes es trabajar más para ganar lo mismo."
   - q: "¿Qué da más resultado, captar más pacientes o convertir mejor a los que ya entran?"
@@ -22,6 +24,8 @@ faq:
   - q: "¿Por dónde empiezo si solo puedo hacer una cosa este mes?"
     a: "Por medir la tasa de aceptación de presupuestos. Es el indicador que más dice sobre la salud comercial de la clínica, se calcula con lo que ya tienes en el software y casi siempre revela que el problema no es la falta de pacientes."
 ---
+**En resumen:** para mejorar la rentabilidad de una clínica dental hay que bajar lo que cuesta cada tratamiento y subir cuántos presupuestos se aceptan. Las siete palancas, por orden: comprar mejor el material y los implantes, ofrecer financiación a los pacientes, mejorar la aceptación de primeras visitas, digitalizar, medir cuatro indicadores, reactivar pacientes y unirse a un grupo de clínicas. Las dos primeras dan resultado antes; la formación del equipo, la que más se acumula.
+
 Aumentar la rentabilidad de una clínica dental no siempre significa atender a más pacientes. En la mayoría de los casos, el margen se mejora **reduciendo costes ocultos, financiando tratamientos y optimizando la aceptación de presupuestos**.
 
 Conviene empezar por una distinción que se pasa por alto: **facturación y rentabilidad no son lo mismo**. Una clínica puede facturar un 20 % más y ganar menos que el año anterior, y es lo que ocurre a menudo. Si los costes crecen al mismo ritmo que los ingresos, trabajar más solo significa trabajar más.
@@ -38,7 +42,7 @@ Comprando a través de una [central de compras dental](/blog/central-de-compras-
 
 ### 2. Ofrece financiación a tus pacientes
 
-Un presupuesto alto es la principal causa de rechazo de tratamientos. Ofrecer [financiación](/financiacion-para-clinicas/) flexible —de 3 a 72 meses— convierte un «me lo pensaré» en un sí, porque cambia la pregunta: el paciente deja de decidir sobre el importe total y pasa a decidir sobre una cuota mensual.
+Un presupuesto alto es la principal causa de rechazo de tratamientos. Ofrecer [tratamientos dentales a plazos](/financiacion-para-clinicas/) —de 3 a 72 meses— convierte un «me lo pensaré» en un sí, porque cambia la pregunta: el paciente deja de decidir sobre el importe total y pasa a decidir sobre una cuota mensual.
 
 Aumenta la aceptación sin que la clínica asuma el riesgo de impago y sin bajar precios, que es la alternativa habitual y mucho peor. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) está el detalle de cómo presentarla.
 
@@ -70,6 +74,8 @@ En [los KPIs de una clínica dental](/blog/kpis-clinica-dental/) explicamos cóm
 Recuperar a un paciente inactivo es mucho más barato que captar uno nuevo: ya te conoce, ya confía y su ficha ya está en tu software. Un sistema de recordatorios de revisión y de seguimiento de tratamientos no terminados rellena la agenda sin aumentar un euro el gasto en publicidad.
 
 Es, además, la palanca que más se descuida, porque no se nota que falta: nadie echa en falta a los pacientes que no vuelven.
+
+Y cuando la agenda sí necesita pacientes nuevos, empieza por no perder los que ya te buscan: lo explicamos en [cómo aumentar las primeras visitas de una clínica dental](/blog/como-aumentar-primeras-visitas-clinica-dental/).
 
 ### 7. Únete a un grupo de clínicas
 

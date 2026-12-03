@@ -74,7 +74,7 @@ El escáner rara vez se queda solo. Una vez tienes el registro digital, se abren
 
 ### Digitaliza tu clínica con HSG Service
 
-Con HSG Service accedes a [maquinaria y escáneres intraorales](/departamentos/maquinaria/) a precio de grupo y con [financiación](/financiacion-para-clinicas/) asequible, para que la inversión no frene la transformación digital de tu clínica. Si estás valorando renovar varios equipos a la vez, en [financiación de maquinaria dental](/blog/financiacion-maquinaria-dental/) desglosamos las opciones.
+Con HSG Service accedes a [maquinaria y escáneres intraorales](/departamentos/maquinaria/) a precio de grupo y con [financiación para clínicas dentales](/financiacion-para-clinicas/), para que la inversión no frene la transformación digital de tu clínica. Si estás valorando renovar varios equipos a la vez, en [financiación de maquinaria dental](/blog/financiacion-maquinaria-dental/) desglosamos las opciones.
 
 ---
 

@@ -26,6 +26,8 @@ La **primera visita** es el momento en el que se gana o se pierde al paciente. N
 
 Y subir la aceptación es, con diferencia, **la palanca más barata que tiene una clínica**. No exige más pacientes, ni más horas, ni más inversión en publicidad. Exige convertir mejor a los que ya entran por la puerta.
 
+Este artículo trata de convertir las primeras visitas que ya tienes. Si lo que te falta es que lleguen más, lo tratamos en [cómo aumentar las primeras visitas de una clínica dental](/blog/como-aumentar-primeras-visitas-clinica-dental/).
+
 ### Antes de nada: mide
 
 Si no sabes cuántos planes de tratamiento presentas al mes y cuántos se aceptan, todo lo que hagas a partir de aquí será a ciegas. Empieza por ahí, aunque sea en una hoja de cálculo. En [los KPIs de una clínica dental](/blog/kpis-clinica-dental/) explicamos cómo calcular la tasa de aceptación y con qué otros indicadores conviene cruzarla.
@@ -50,7 +52,7 @@ Y preséntalo completo. Fraccionar el plan «para que no se asuste» parece prud
 
 ### 4. Traduce el presupuesto a cuota mensual
 
-Ten la [financiación](/financiacion-para-clinicas/) preparada y presenta el importe como una cuota asumible. Es una de las formas más eficaces de evitar el rechazo por precio, y funciona mejor cuando se ofrece de forma sistemática, no solo cuando el paciente protesta. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) entramos en el detalle.
+Ten la [financiación de pacientes dentales](/financiacion-para-clinicas/) preparada y presenta el importe como una cuota asumible. Es una de las formas más eficaces de evitar el rechazo por precio, y funciona mejor cuando se ofrece de forma sistemática, no solo cuando el paciente protesta. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) entramos en el detalle.
 
 ### 5. Implica a todo el equipo
 
