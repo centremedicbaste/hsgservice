@@ -1,0 +1,23 @@
+src/blog/como-aumentar-primeras-visitas-clinica-dental.md
+  s_30a9190a4750ad::t_73c0a8f120c3d6 5,7
+src/blog/financiar-tratamientos-dentales-pacientes.md
+  s_30a9190a4750ad::t_d426eb0d6f5f57 5,7
+docs/owners-seo.md
+  s_30a9190a4750ad::t_dc8beeea0079f6 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "12b11e80dc2439ea53e374cbb845209f870f4068",
+  "prompts": {},
+  "sessions": {
+    "s_30a9190a4750ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2509e210-b83e-4c56-a599-f5982f932437",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
