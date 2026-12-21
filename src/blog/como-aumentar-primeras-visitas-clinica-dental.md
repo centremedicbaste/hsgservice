@@ -2,9 +2,9 @@
 title: "Cómo aumentar las primeras visitas de una clínica dental"
 subtitle: Más pacientes nuevos sin disparar el gasto en publicidad
 date: 2026-11-30
-description: "Cómo aumentar las primeras visitas de tu clínica dental: recepción, ficha de Google, reseñas, web, recomendaciones y medición del origen de cada paciente."
+description: "Seis vías para que entren más pacientes nuevos en tu clínica dental, empezando por dejar de perder las primeras visitas que ya llegan."
 eleventyComputed:
-  metaTitle: "Cómo aumentar las primeras visitas de una clínica dental"
+  metaTitle: "Aumentar las primeras visitas de tu clínica dental: 6 vías"
 image: /assets/static/formacion/master3.webp
 imageAlt: Formación en captación de primeras visitas para clínicas dentales
 categoria: Primeras visitas
