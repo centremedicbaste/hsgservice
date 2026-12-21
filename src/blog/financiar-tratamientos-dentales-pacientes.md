@@ -2,9 +2,9 @@
 title: "Cómo financiar tratamientos dentales a tus pacientes"
 subtitle: Aumenta la aceptación de presupuestos con financiación
 date: 2026-06-24
-description: "La financiación de tratamientos dentales ayuda a que más pacientes acepten su presupuesto. Cómo ofrecerla en tu clínica y qué plazos funcionan."
+description: "Cómo ofrecer financiación a tus pacientes sin asumir el riesgo de impago: plazos de 3 a 72 meses y la clínica cobra en 24-48 h."
 eleventyComputed:
-  metaTitle: "Cómo financiar tratamientos dentales a pacientes"
+  metaTitle: "Cómo ofrecer financiación dental a tus pacientes"
 image: /assets/static/ilustraciones/implantes.webp
 imageAlt: Implante dental con su corona junto a unas monedas
 categoria: Financiación
