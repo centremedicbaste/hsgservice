@@ -24,7 +24,7 @@ faq:
 ---
 Renovar la maquinaria de una clínica dental —sillón, escáner intraoral, TAC, autoclave— supone inversiones de miles de euros. Pagarlas al contado descapitaliza la clínica justo donde más duele: la tesorería. La **financiación de maquinaria dental** permite renovar equipos pagando una cuota mensual asumible mientras el propio equipo genera ingresos.
 
-### ¿Por qué financiar en lugar de pagar al contado?
+## ¿Por qué financiar en lugar de pagar al contado?
 
 - **Proteges tu tesorería.** La caja se queda para imprevistos y para crecer.
 - **El equipo se paga solo.** Un escáner o un TAC empieza a generar ingresos desde el primer mes.
@@ -33,7 +33,7 @@ Renovar la maquinaria de una clínica dental —sillón, escáner intraoral, TAC
 
 El argumento en contra es legítimo y conviene decirlo: financiar cuesta más que pagar al contado. La pregunta correcta no es cuál sale más barato, sino **para qué necesitas la caja**. Una clínica sin colchón de tesorería es una clínica frágil ante una avería, una baja o un mes flojo.
 
-### Préstamo, leasing o renting
+## Préstamo, leasing o renting
 
 No son lo mismo y la elección cambia el resultado:
 
@@ -43,20 +43,20 @@ No son lo mismo y la elección cambia el resultado:
 
 El tratamiento contable y fiscal es distinto en cada caso. Antes de firmar, coméntalo con tu asesoría: la diferencia puede ser relevante y depende de tu situación concreta.
 
-### Qué equipos conviene financiar
+## Qué equipos conviene financiar
 
 1. **Escáner intraoral.** El primer paso de la [digitalización de la clínica](/blog/escaner-intraoral-clinica-dental/): reduce visitas y tiempo de sillón, y mejora la aceptación porque el paciente ve su boca en pantalla.
 2. **Sillón dental.** El corazón de la clínica. Un sillón moderno mejora la experiencia del paciente y la ergonomía del equipo, que a largo plazo es un asunto de salud laboral.
 3. **TAC dental.** Imprescindible para implantología avanzada, y además evita derivar al paciente fuera de la clínica en el peor momento: justo cuando estás ganándote su confianza.
 4. **Autoclave.** Renovarlo evita paradas por averías que bloquean la agenda entera. Es la inversión menos lucida y una de las que más disgustos ahorra.
 
-### Cómo decidir el plazo
+## Cómo decidir el plazo
 
 El error más común es estirar el plazo para que la cuota quede pequeña. Suena prudente y no lo es: acabas pagando un equipo que ya has sustituido.
 
 La regla práctica es **ajustar el plazo a la vida útil esperada del equipo**, no a lo que te gustaría pagar al mes. Si la cuota resultante no encaja, el problema no es el plazo: es que ese equipo todavía no toca.
 
-### Antes de firmar, comprueba
+## Antes de firmar, comprueba
 
 - **El coste total**, no solo la cuota. Pide el importe final que vas a haber pagado.
 - **Si hay comisión de apertura** y de cancelación anticipada.
@@ -65,7 +65,7 @@ La regla práctica es **ajustar el plazo a la vida útil esperada del equipo**, 
 
 Ese último punto es el que más se olvida. El ahorro tiene dos lados: lo que pagas por el dinero y lo que pagas por el aparato.
 
-### Financiación con condiciones de grupo
+## Financiación con condiciones de grupo
 
 Negociar la financiación de un equipo tú solo no es lo mismo que hacerlo con la fuerza de cientos de clínicas. Los socios de HSG Service acceden a [financiación para clínicas dentales](/financiacion-para-clinicas/) y a [maquinaria a precio de grupo](/departamentos/maquinaria/) con condiciones que no conseguirían de forma individual:
 
@@ -73,7 +73,7 @@ Negociar la financiación de un equipo tú solo no es lo mismo que hacerlo con l
 - Financiación adaptada a la clínica, negociada con el volumen de más de 360 socios.
 - Asesoramiento en la elección del equipo y del plan de pago.
 
-### La otra cara: financiar también a tus pacientes
+## La otra cara: financiar también a tus pacientes
 
 La misma lógica aplica del lado del paciente: si tu clínica ofrece [financiación de tratamientos](/blog/financiar-tratamientos-dentales-pacientes/), más presupuestos aceptados pagarán la cuota de tu nueva maquinaria. Financiación por ambos lados es una clínica más rentable, y además el equipo nuevo suele mejorar por sí mismo la aceptación, porque el paciente ve lo que le pasa en vez de oírlo.
 

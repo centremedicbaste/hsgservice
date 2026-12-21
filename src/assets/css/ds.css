@@ -1442,6 +1442,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   flex: 0 0 auto;
   margin: 0;
   font-size: var(--t-h4);
+  font-weight: 700; /* era un <h2>; ahora es <p> para no entrar en la jerarquía */
   color: #fff;
 }
 .cookies__txt {
@@ -1493,7 +1494,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   border-radius: var(--r-card);
   box-shadow: 0 24px 64px rgba(1,37,99,.28);
 }
-.cookies-panel__tit { margin: 0 0 var(--s-3); font-size: var(--t-h4); }
+.cookies-panel__tit { margin: 0 0 var(--s-3); font-size: var(--t-h4); font-weight: 700; }
 .cookies-panel__cat {
   padding: var(--s-4) 0;
   border-top: 1px solid var(--c-line-soft);

@@ -28,7 +28,7 @@ El precio es la principal razón por la que un paciente no acepta un tratamiento
 
 Pero la financiación no funciona sola. Funciona cuando está integrada en cómo se presenta el plan de tratamiento. Una clínica que tiene financiación contratada y la menciona solo cuando el paciente protesta por el precio está desaprovechando la mayor parte de su efecto.
 
-### Por qué cambia la decisión del paciente
+## Por qué cambia la decisión del paciente
 
 La diferencia es psicológica, no financiera. Un paciente al que le presentas un tratamiento de 3.200 € tiene que decidir sobre 3.200 €, y eso lo compara con todo lo demás que podría hacer con ese dinero. Ese mismo paciente, con una cuota a 36 meses, decide sobre un gasto mensual, y eso lo compara con su presupuesto doméstico. **Es una pregunta distinta, y se responde que sí mucho más a menudo.**
 
@@ -39,7 +39,7 @@ De ahí se derivan cuatro efectos concretos:
 - La clínica **cobra por adelantado** y no asume el riesgo de impago.
 - Mejora la experiencia: el paciente percibe flexibilidad y no se siente juzgado por no poder pagarlo de una vez.
 
-### Qué debe cumplir una buena financiación
+## Qué debe cumplir una buena financiación
 
 Antes de firmar con nadie, comprueba estos puntos:
 
@@ -52,7 +52,7 @@ Antes de firmar con nadie, comprueba estos puntos:
 
 Con [la financiación de HSG Service](/financiacion-para-clinicas/) las clínicas trabajan con 4 entidades, plazos de **3 a 72 meses** e importes desde 120 € hasta 18.000 €, con abono de la liquidación en 24-48 horas. Las condiciones se negocian con el volumen conjunto de más de 360 clínicas asociadas.
 
-### Cómo presentarla en la primera visita
+## Cómo presentarla en la primera visita
 
 1. **Presenta siempre el tratamiento completo** y su beneficio clínico antes de hablar de dinero.
 2. **Traduce el importe a cuota mensual** desde el primer momento, sin esperar a que el paciente objete.
@@ -62,20 +62,20 @@ Con [la financiación de HSG Service](/financiacion-para-clinicas/) las clínica
 
 El [protocolo de primera visita dental](/blog/protocolo-primera-visita-dental/) entra en detalle en cada fase, y en [cómo mejorar la aceptación de primeras visitas](/blog/mejorar-aceptacion-primeras-visitas/) tratamos los errores más frecuentes en esta conversación.
 
-### Los errores más habituales
+## Los errores más habituales
 
 - **Ofrecerla solo como último recurso.** Si la financiación aparece después de la objeción, el paciente ya ha empezado a decir que no.
 - **Dejar que la presente solo el odontólogo.** Recepción y auxiliares intervienen en la decisión mucho más de lo que se reconoce. Si no saben explicarla, el mensaje se rompe.
 - **No tener una cuota calculada.** «Se puede financiar» no vende. «Son X euros al mes» sí.
 - **No medir la tasa de aceptación.** Sin ese dato no sabes si lo que estás haciendo funciona. Lo explicamos en [los KPIs de una clínica dental](/blog/kpis-clinica-dental/).
 
-### El impacto en la rentabilidad
+## El impacto en la rentabilidad
 
 Subir unos puntos la tasa de aceptación de presupuestos tiene un efecto directo en la facturación **sin gastar un euro más en captación**. Es, con diferencia, una de las formas más rápidas de [aumentar la rentabilidad de la clínica](/blog/como-aumentar-rentabilidad-clinica-dental/): no requiere más pacientes, ni más horas, ni más inversión en publicidad. Requiere convertir mejor a los que ya entran por la puerta.
 
 Y recuerda que la financiación también funciona del lado de la clínica, por ejemplo para [renovar tu maquinaria dental](/blog/financiacion-maquinaria-dental/) sin descapitalizarte.
 
-### Más allá de la odontología
+## Más allá de la odontología
 
 El mismo mecanismo funciona en cualquier sector sanitario privado con tratamientos de importe medio alto y decisión aplazada. Si tu centro es también estético o capilar, en [clínicas estéticas](/clinicas-esteticas/) explicamos cómo encaja la financiación junto a la compra agrupada.
 

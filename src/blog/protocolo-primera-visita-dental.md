@@ -22,7 +22,7 @@ faq:
 ---
 La diferencia entre una clínica con un 40% de aceptación y otra con un 80% rara vez está en el precio: está en **tener un protocolo de primera visita** y en que todo el equipo lo siga igual. Este es el guion, fase por fase.
 
-### Fase 1 — La llamada: la primera visita empieza antes de la visita
+## Fase 1 — La llamada: la primera visita empieza antes de la visita
 
 El paciente ya se está formando una opinión al teléfono. En esta llamada debes:
 
@@ -30,13 +30,13 @@ El paciente ya se está formando una opinión al teléfono. En esta llamada debe
 - Preguntar **cómo nos ha conocido** (dato de oro para tu marketing).
 - Confirmar la cita por WhatsApp o SMS con **nombre del profesional** que le atenderá.
 
-### Fase 2 — La recepción: los primeros 60 segundos
+## Fase 2 — La recepción: los primeros 60 segundos
 
 - Recibir al paciente **por su nombre**: significa que se le esperaba.
 - Entregar la documentación ya preparada, no hacerle rellenar formularios largos de pie.
 - Nunca dejarle esperando sin información: si hay retraso, se comunica.
 
-### Fase 3 — La entrevista: escuchar antes de explorar
+## Fase 3 — La entrevista: escuchar antes de explorar
 
 Este es el paso que más clínicas se saltan. Antes de mirar la boca, **siéntate a hablar**:
 
@@ -46,7 +46,7 @@ Este es el paso que más clínicas se saltan. Antes de mirar la boca, **siéntat
 
 Sin esta información no puedes personalizar la propuesta y el paciente percibirá un presupuesto genérico.
 
-### Fase 4 — La exploración: hacer visible el problema
+## Fase 4 — La exploración: hacer visible el problema
 
 El paciente no compra lo que no entiende. Apóyate en la imagen:
 
@@ -54,13 +54,13 @@ El paciente no compra lo que no entiende. Apóyate en la imagen:
 - Un [escáner intraoral](/blog/escaner-intraoral-clinica-dental/) permite que **vea su propia boca** en 3D: sube la comprensión y la aceptación.
 - Explica el problema en su idioma, no en terminología clínica.
 
-### Fase 5 — La presentación del plan: beneficio antes que precio
+## Fase 5 — La presentación del plan: beneficio antes que precio
 
 - Presenta **el plan completo**, no fragmentado. Si troceas el tratamiento por miedo al precio, el paciente decidirá por trozos.
 - Explica **qué gana**, no solo qué le vas a hacer.
 - Ordena: primero salud, después función, después estética.
 
-### Fase 6 — El precio y las formas de pago
+## Fase 6 — El precio y las formas de pago
 
 Aquí se pierde la mayoría de los casos. Tres reglas:
 
@@ -68,7 +68,7 @@ Aquí se pierde la mayoría de los casos. Tres reglas:
 2. **Traduce el importe a cuota mensual.** El paciente decide sobre la cuota, no sobre el total.
 3. **Ten la [financiación para pacientes](/financiacion-para-clinicas/) preparada y tramitable en el momento.** Si el paciente tiene que "pensárselo" e ir al banco, lo has perdido.
 
-### Fase 7 — El seguimiento de las visitas sin cierre
+## Fase 7 — El seguimiento de las visitas sin cierre
 
 No todas las primeras visitas cierran el mismo día, y no pasa nada: lo que no puede pasar es que **nadie vuelva a llamar**.
 

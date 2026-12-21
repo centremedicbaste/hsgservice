@@ -27,7 +27,7 @@ General de Protección de Datos. El responsable es
 
 Solo dos cosas, y una de ellas depende de ti.
 
-#### a) Tu propia decisión sobre las cookies
+### a) Tu propia decisión sobre las cookies
 
 Cuando aceptas o rechazas en el aviso, guardamos esa respuesta en el
 almacenamiento local de tu navegador. Es lo único que nos permite no volver a
@@ -41,7 +41,7 @@ preguntarte en cada página.
 | **Duración** | Hasta que borres los datos del navegador |
 | **Consentimiento** | No lo necesita: es imprescindible para respetar tu elección (art. 22.2 LSSI) |
 
-#### b) Medición del uso de la web — solo si la aceptas
+### b) Medición del uso de la web — solo si la aceptas
 
 Usamos **Google Analytics 4** para saber cuántas personas visitan la web, qué
 páginas leen y desde dónde llegan. Nos sirve para decidir qué contenido

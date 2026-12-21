@@ -32,7 +32,7 @@ Conviene empezar por una distinción que se pasa por alto: **facturación y rent
 
 Estas son las siete palancas, ordenadas de la que antes da resultado a la que más tarda.
 
-### 1. Reduce el coste de tu material e implantes
+## 1. Reduce el coste de tu material e implantes
 
 El material fungible y los implantes son una de las mayores partidas de gasto, y la única que puedes reducir **sin tocar nada de cómo trabajas**. No afecta al paciente, no afecta al equipo y no requiere aprender nada nuevo. Por eso es la primera.
 
@@ -40,25 +40,25 @@ Comprando a través de una [central de compras dental](/blog/central-de-compras-
 
 **Cómo empezar:** coge las facturas de material e implantes de los últimos doce meses, suma el total y compáralo línea a línea con las condiciones de grupo. Ese cálculo, con tus cifras, te dice en una tarde si te compensa.
 
-### 2. Ofrece financiación a tus pacientes
+## 2. Ofrece financiación a tus pacientes
 
 Un presupuesto alto es la principal causa de rechazo de tratamientos. Ofrecer [tratamientos dentales a plazos](/financiacion-para-clinicas/) —de 3 a 72 meses— convierte un «me lo pensaré» en un sí, porque cambia la pregunta: el paciente deja de decidir sobre el importe total y pasa a decidir sobre una cuota mensual.
 
 Aumenta la aceptación sin que la clínica asuma el riesgo de impago y sin bajar precios, que es la alternativa habitual y mucho peor. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) está el detalle de cómo presentarla.
 
-### 3. Mejora la aceptación de primeras visitas
+## 3. Mejora la aceptación de primeras visitas
 
 La primera visita es donde se gana o se pierde el paciente. Formar al equipo en protocolos de primeras visitas puede subir varios puntos tu tasa de aceptación, y **cada punto es facturación que ya estaba dentro de la clínica**: no exige más publicidad, ni más horas, ni más inversión.
 
 No depende solo del odontólogo. Recepción marca las expectativas en la llamada de cita, la auxiliar sostiene la confianza durante la exploración, y el plan de tratamiento se presenta al final de una cadena que empezó mucho antes. Lo desarrollamos en [cómo mejorar la aceptación de primeras visitas](/blog/mejorar-aceptacion-primeras-visitas/) y en el [protocolo de primera visita dental](/blog/protocolo-primera-visita-dental/).
 
-### 4. Digitaliza los procesos de la clínica
+## 4. Digitaliza los procesos de la clínica
 
 Un [escáner intraoral](/blog/escaner-intraoral-clinica-dental/) reduce el tiempo de tratamiento y las visitas del paciente. Menos sillón por caso significa más casos con la misma agenda y mejor experiencia.
 
 Pero el retorno no está donde suele contarse. No está en escanear más rápido que tomar una impresión: está en las **repeticiones que dejan de ocurrir**, en los ajustes que ya no hacen falta en la entrega y en los casos que se aceptan porque el paciente ha visto su boca en pantalla. Si vas a invertir, mide esas tres cosas antes y después.
 
-### 5. Controla tus indicadores
+## 5. Controla tus indicadores
 
 Sin datos no hay mejora, y la mayoría de las clínicas toman decisiones de gestión por intuición. Los indicadores mínimos son cuatro:
 
@@ -69,7 +69,7 @@ Sin datos no hay mejora, y la mayoría de las clínicas toman decisiones de gest
 
 En [los KPIs de una clínica dental](/blog/kpis-clinica-dental/) explicamos cómo calcular cada uno y cómo interpretarlo. Lo que se mide, se mejora; lo que no, se repite.
 
-### 6. Fideliza y reactiva pacientes
+## 6. Fideliza y reactiva pacientes
 
 Recuperar a un paciente inactivo es mucho más barato que captar uno nuevo: ya te conoce, ya confía y su ficha ya está en tu software. Un sistema de recordatorios de revisión y de seguimiento de tratamientos no terminados rellena la agenda sin aumentar un euro el gasto en publicidad.
 
@@ -77,7 +77,7 @@ Es, además, la palanca que más se descuida, porque no se nota que falta: nadie
 
 Y cuando la agenda sí necesita pacientes nuevos, empieza por no perder los que ya te buscan: lo explicamos en [cómo aumentar las primeras visitas de una clínica dental](/blog/como-aumentar-primeras-visitas-clinica-dental/).
 
-### 7. Únete a un grupo de clínicas
+## 7. Únete a un grupo de clínicas
 
 Competir en solitario contra franquicias y grandes marcas es difícil, y no por una cuestión de calidad clínica: por estructura de costes. Una cadena compra mejor, negocia mejor y amortiza mejor su equipamiento, sencillamente porque tiene volumen.
 
@@ -85,7 +85,7 @@ Formar parte de un grupo como HSG Service te da acceso a mejores precios, [finan
 
 ---
 
-### Por dónde empezar
+## Por dónde empezar
 
 Si tuvieras que elegir solo dos cosas este trimestre, serían estas:
 

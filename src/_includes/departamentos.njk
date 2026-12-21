@@ -19,8 +19,10 @@ eleventyComputed:
 <article class="section bg-white">
   <div class="container">
     {%- if ilustracion %}
+    {# Decorativa a propósito: ilustra el H1 de la página sin añadir información
+       que no esté ya en el texto. #}
     <img class="ilu-lead" src="/assets/static/ilustraciones/icono/{{ ilustracion }}.webp"
-         alt="" width="360" height="360" loading="lazy">
+         alt="" role="presentation" width="360" height="360" loading="lazy">
     {%- endif %}
     <div class="prose">{{ content | safe }}</div>
   </div>
