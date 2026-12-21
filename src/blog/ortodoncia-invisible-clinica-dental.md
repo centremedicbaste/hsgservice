@@ -26,7 +26,7 @@ La **ortodoncia invisible** con alineadores se ha convertido en uno de los trata
 
 Para la clínica es, además, un tratamiento de **alto valor y bajo tiempo de sillón**. Esa combinación es poco frecuente, y es la razón por la que conviene mirarlo con atención aunque hoy no lo ofrezcas.
 
-### Por qué los pacientes la prefieren
+## Por qué los pacientes la prefieren
 
 - **Estética.** Los alineadores son transparentes y apenas se notan en el día a día.
 - **Comodidad.** Son removibles, sin brackets ni alambres que rocen la mucosa.
@@ -34,7 +34,7 @@ Para la clínica es, además, un tratamiento de **alto valor y bajo tiempo de si
 - **Previsibilidad.** El paciente ve una simulación del resultado antes de empezar. Esto es determinante: convierte una promesa abstracta en algo que puede mirar.
 - **Menos urgencias.** No hay brackets despegados ni alambres clavados, lo que significa menos visitas imprevistas para él y menos huecos rotos en tu agenda.
 
-### Por qué le conviene a tu clínica
+## Por qué le conviene a tu clínica
 
 Hay tres razones, y conviene separarlas porque operan de forma distinta.
 
@@ -46,7 +46,7 @@ Hay tres razones, y conviene separarlas porque operan de forma distinta.
 
 Combinado con [financiación de tratamientos](/blog/financiar-tratamientos-dentales-pacientes/), la aceptación de este tipo de casos aumenta de forma notable, porque el importe deja de ser el obstáculo.
 
-### Qué necesitas para empezar a ofrecerlo
+## Qué necesitas para empezar a ofrecerlo
 
 No hace falta reconvertir la clínica, pero sí cubrir cuatro cosas:
 
@@ -55,7 +55,7 @@ No hace falta reconvertir la clínica, pero sí cubrir cuatro cosas:
 3. **Un proveedor con soporte real.** El valor de un sistema de alineadores no está solo en el plástico: está en el equipo de planificación que hay detrás y en la rapidez con que te resuelven una duda a mitad de tratamiento.
 4. **Un protocolo para presentarlo.** Es el punto que más se descuida y el que más condiciona el resultado económico.
 
-### Cómo presentarlo para que lo acepten
+## Cómo presentarlo para que lo acepten
 
 La simulación es tu mejor herramienta de venta, pero solo si la usas en el momento correcto.
 
@@ -66,14 +66,14 @@ La simulación es tu mejor herramienta de venta, pero solo si la usas en el mome
 
 Si quieres trabajar esto con todo el equipo, nuestra [formación en primeras visitas](/formacion/) y el [protocolo de primera visita](/blog/protocolo-primera-visita-dental/) entran en detalle en cómo se presenta un plan de tratamiento de importe alto.
 
-### Los errores que más caros salen
+## Los errores que más caros salen
 
 - **Aceptar casos fuera de tu rango.** El coste no es el caso: es el tiempo que te consume y el paciente descontento que se lleva por delante tu reputación local.
 - **No contar con la financiación preparada.** Si el paciente dice que sí y tienes que pedirle que vuelva otro día para tramitar el pago, pierdes parte de esos síes.
 - **Presentar la simulación por correo.** La decisión se toma en la clínica, no en el sofá de casa.
 - **No medir.** Si no sabes cuántos casos de alineadores presentas al mes y cuántos se aceptan, no sabes si el tratamiento te está funcionando. Lo tratamos en [los KPIs de una clínica dental](/blog/kpis-clinica-dental/).
 
-### Ofrécela a precio de grupo con HSG Service
+## Ofrécela a precio de grupo con HSG Service
 
 El margen de un caso de alineadores depende directamente de lo que te cuesta el tratamiento. Con HSG Service accedes a [ortodoncia invisible](/departamentos/ortodoncia/) con alineadores **Suresmile** a precio de grupo: las condiciones se negocian con el volumen conjunto de más de 360 clínicas asociadas, no con el tuyo individual.
 

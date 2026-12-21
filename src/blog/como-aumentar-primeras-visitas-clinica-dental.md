@@ -24,7 +24,7 @@ faq:
 
 Casi todas las clínicas que quieren más pacientes nuevos piensan primero en publicidad. Es comprensible, pero suele ser el orden equivocado: si la clínica pierde por el camino una parte de los pacientes que ya la buscan, pagar por traer más solo hace más grande el agujero.
 
-### Antes de captar más, deja de perder las que ya llegan
+## Antes de captar más, deja de perder las que ya llegan
 
 Una primera visita se pierde muchas veces antes de llegar al sillón. Revisa estos tres puntos durante un par de semanas:
 
@@ -34,7 +34,7 @@ Una primera visita se pierde muchas veces antes de llegar al sillón. Revisa est
 
 Ninguno de los tres exige gastar más. Solo exige mirar.
 
-### 1. La recepción es la primera conversión
+## 1. La recepción es la primera conversión
 
 La llamada de cita es el primer momento en el que la clínica puede ganar o perder al paciente. Quien la atiende debería saber recoger el motivo real de la consulta, transmitir confianza y **ofrecer una cita concreta** («¿le va bien el martes a las diez o prefiere el jueves por la tarde?») en lugar de un «ya le llamaremos».
 
@@ -45,13 +45,13 @@ Dos hábitos marcan la diferencia:
 
 La captación de primeras visitas desde recepción y la gestión de agendas son, precisamente, uno de los módulos de nuestra [masterclass de primeras visitas](/formacion/).
 
-### 2. Ficha de Google y reseñas
+## 2. Ficha de Google y reseñas
 
 Cuando alguien busca un dentista cerca, lo primero que ve es la ficha de Google de las clínicas de la zona, con su valoración y sus reseñas. Una ficha completa (horario real, teléfono, fotos de la clínica y del equipo, tratamientos) y con reseñas recientes inspira más confianza que otra sin actividad.
 
 Las reseñas no llegan solas: hay que pedirlas. El mejor momento es justo al terminar un tratamiento que ha ido bien, con un enlace directo que el paciente pueda abrir desde el móvil. Y conviene responderlas todas, también las negativas, con calma y sin datos clínicos.
 
-### 3. Una web que facilite pedir cita
+## 3. Una web que facilite pedir cita
 
 La web no tiene que ser espectacular; tiene que ponérselo fácil al paciente:
 
@@ -60,13 +60,13 @@ La web no tiene que ser espectacular; tiene que ponérselo fácil al paciente:
 - **Una página por tratamiento** importante (implantes, ortodoncia invisible, estética dental), con lo que el paciente quiere saber antes de llamar.
 - **La financiación a la vista.** Que el paciente sepa desde el principio que puede pagar su tratamiento a plazos elimina una de las razones para no pedir cita. Te explicamos cómo funciona la [financiación de pacientes dentales](/financiacion-para-clinicas/) que ofrecemos a las clínicas asociadas.
 
-### 4. Pide recomendaciones a tus pacientes
+## 4. Pide recomendaciones a tus pacientes
 
 Un paciente satisfecho es el mejor canal de captación que tiene una clínica, y el que más se desaprovecha porque nadie se lo pide. Igual que con las reseñas, el momento es el final de un tratamiento con buen resultado. Una frase sencilla del equipo («si conoce a alguien que lo necesite, estaremos encantados de atenderle») hace más de lo que parece.
 
 Los pacientes que llegan recomendados, además, llegan con la confianza ya ganada, y eso se nota después en la primera visita.
 
-### 5. Publicidad, sí, pero medida
+## 5. Publicidad, sí, pero medida
 
 Si inviertes en Google o en redes sociales, hazlo con dos condiciones:
 
@@ -75,13 +75,13 @@ Si inviertes en Google o en redes sociales, hazlo con dos condiciones:
 
 Sin esa medición no sabrás qué campaña trae pacientes y cuál solo trae gasto. Lo explicamos en [los KPIs de una clínica dental](/blog/kpis-clinica-dental/).
 
-### 6. Convierte las primeras visitas que ya tienes
+## 6. Convierte las primeras visitas que ya tienes
 
 Aumentar las primeras visitas solo tiene sentido si después se convierten en tratamientos. Más pacientes nuevos con la misma tasa de aceptación llenan la agenda, pero no mejoran el margen en proporción.
 
 Por eso la captación y la conversión se trabajan juntas. En [cómo mejorar la aceptación de primeras visitas](/blog/mejorar-aceptacion-primeras-visitas/) y en el [protocolo de primera visita dental](/blog/protocolo-primera-visita-dental/) explicamos qué pasa una vez el paciente está en la clínica, y en [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/), cómo evitar que el precio frene la decisión.
 
-### Los errores que más primeras visitas cuestan
+## Los errores que más primeras visitas cuestan
 
 - **Invertir en publicidad sin medir el origen.** Se paga por pacientes que no se sabe si llegan.
 - **No devolver las llamadas perdidas.** Es la fuga más barata de tapar.
@@ -89,7 +89,7 @@ Por eso la captación y la conversión se trabajan juntas. En [cómo mejorar la 
 - **No pedir reseñas ni recomendaciones.** Los pacientes contentos no lo cuentan si nadie se lo pide.
 - **Dar la primera cita libre a semanas vista.** El paciente nuevo no espera.
 
-### Crea tu propio sistema de primeras visitas
+## Crea tu propio sistema de primeras visitas
 
 En HSG Service impartimos la [masterclass de primeras visitas](/formacion/) para clínicas dentales: cómo crear tu propio sistema de generación de primeras visitas automatizado, el protocolo desde que el paciente entra en la clínica, cómo presentar las formas de pago y cómo recuperar a los pacientes que no han vuelto. Es en directo, con certificado de participación y pensada para todo el equipo, no solo para el odontólogo.
 

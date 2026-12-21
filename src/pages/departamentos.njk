@@ -66,7 +66,10 @@ faq:
       {%- for departamento in collections.departamentos -%}
       <a class="card" href="{{ departamento.url }}">
         {%- if departamento.data.ilustracion %}
-        <img class="card__ilu" src="/assets/static/ilustraciones/icono/{{ departamento.data.ilustracion }}.webp" alt="" width="360" height="360" loading="lazy">
+        {# Decorativa a propósito: la tarjeta ya lleva el título del servicio y su
+           descripción, así que un alt descriptivo haría que el lector de pantalla
+           leyera dos veces lo mismo dentro del mismo enlace. #}
+        <img class="card__ilu" src="/assets/static/ilustraciones/icono/{{ departamento.data.ilustracion }}.webp" alt="" role="presentation" width="360" height="360" loading="lazy">
         {%- endif %}
         <h3 class="card__title">{{ departamento.data.title }}</h3>
         <p class="card__text">{{ departamento.data.descripcion }}</p>

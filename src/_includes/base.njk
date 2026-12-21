@@ -97,10 +97,12 @@
           "addressRegion": "Barcelona",
           "addressCountry": "ES"
         },
+        {# Solo perfiles reales que enlazan de vuelta a hsgservice.es. Antes aquí
+           iban las portadas de LinkedIn, Instagram y YouTube, que no declaran
+           nada. Cuando exista la página de empresa en LinkedIn, se añade aquí. #}
         "sameAs": [
-          "{{ global.social_linkedin | trim }}",
           "{{ global.social_instagram | trim }}",
-          "{{ global.social_youtube | trim }}"
+          "{{ global.social_facebook | trim }}"
         ]
       },
       {

@@ -28,37 +28,37 @@ Y subir la aceptación es, con diferencia, **la palanca más barata que tiene un
 
 Este artículo trata de convertir las primeras visitas que ya tienes. Si lo que te falta es que lleguen más, lo tratamos en [cómo aumentar las primeras visitas de una clínica dental](/blog/como-aumentar-primeras-visitas-clinica-dental/).
 
-### Antes de nada: mide
+## Antes de nada: mide
 
 Si no sabes cuántos planes de tratamiento presentas al mes y cuántos se aceptan, todo lo que hagas a partir de aquí será a ciegas. Empieza por ahí, aunque sea en una hoja de cálculo. En [los KPIs de una clínica dental](/blog/kpis-clinica-dental/) explicamos cómo calcular la tasa de aceptación y con qué otros indicadores conviene cruzarla.
 
-### 1. Prepara la visita antes de que llegue el paciente
+## 1. Prepara la visita antes de que llegue el paciente
 
 Conoce el motivo de la consulta, revisa su historial y organiza la agenda para dedicarle el tiempo necesario. Un paciente que se siente esperado confía más.
 
 Esto empieza en la llamada de cita: quien la atiende debería recoger el motivo real de la consulta, no solo un hueco en la agenda. Esa información es la que permite preparar la visita.
 
-### 2. Identifica el perfil del paciente
+## 2. Identifica el perfil del paciente
 
 No todos los pacientes deciden igual. Hay quien necesita datos y comparativas, quien necesita que le tranquilicen y quien decide por recomendación de un tercero que no está en la sala. Saber identificar su perfil y adaptar la comunicación es clave para generar confianza y transmitir seguridad.
 
 La señal más útil suele ser la pregunta que hace primero. Quien pregunta por el precio antes que por el tratamiento está diciéndote por dónde va a ir la conversación.
 
-### 3. Presenta el plan de tratamiento completo
+## 3. Presenta el plan de tratamiento completo
 
 Explica el tratamiento y su beneficio **antes** que el precio. El paciente debe entender qué gana, no solo cuánto cuesta. Apóyate en la imagen y en la digitalización para que lo visualice: una radiografía o un [escaneado intraoral](/blog/escaner-intraoral-clinica-dental/) en pantalla explican en diez segundos lo que cuesta dos minutos describir.
 
 Y preséntalo completo. Fraccionar el plan «para que no se asuste» parece prudente y casi siempre sale mal: el paciente acepta la primera fase, pierde la noción del conjunto y no vuelve para el resto.
 
-### 4. Traduce el presupuesto a cuota mensual
+## 4. Traduce el presupuesto a cuota mensual
 
 Ten la [financiación de pacientes dentales](/financiacion-para-clinicas/) preparada y presenta el importe como una cuota asumible. Es una de las formas más eficaces de evitar el rechazo por precio, y funciona mejor cuando se ofrece de forma sistemática, no solo cuando el paciente protesta. En [cómo financiar tratamientos dentales a tus pacientes](/blog/financiar-tratamientos-dentales-pacientes/) entramos en el detalle.
 
-### 5. Implica a todo el equipo
+## 5. Implica a todo el equipo
 
 Desde la recepción hasta la persona en prácticas, todo el equipo participa en el cierre. El paciente lee señales todo el rato: cómo le recibieron, si la auxiliar transmitió seguridad, si alguien le explicó qué iba a pasar a continuación. Un equipo formado y coordinado transmite profesionalidad; uno desalineado siembra dudas sin pretenderlo.
 
-### 6. Haz seguimiento de las visitas sin cierre
+## 6. Haz seguimiento de las visitas sin cierre
 
 No todas las primeras visitas se cierran el mismo día, y eso no es un fracaso. El fracaso es no volver a llamar.
 
@@ -66,7 +66,7 @@ No todas las primeras visitas se cierran el mismo día, y eso no es un fracaso. 
 - Déjalo **registrado** en la ficha, con el motivo exacto de la duda.
 - Haz la llamada **tú o alguien del equipo clínico**, no un recordatorio automático.
 
-### Los errores que más casos cuestan
+## Los errores que más casos cuestan
 
 - **Dar el precio antes que el diagnóstico.** La cifra se queda sola en la cabeza del paciente, sin nada que la justifique.
 - **Enviar el presupuesto por correo.** Se lee sin contexto y sin nadie que resuelva la primera objeción.
@@ -76,7 +76,7 @@ No todas las primeras visitas se cierran el mismo día, y eso no es un fracaso. 
 
 El [protocolo de primera visita dental](/blog/protocolo-primera-visita-dental/) desarrolla cada fase paso a paso, desde la llamada inicial hasta el seguimiento.
 
-### Fórmate con especialistas
+## Fórmate con especialistas
 
 En HSG Service ofrecemos [formación en primeras visitas y técnicas de venta](/formacion/) diseñada específicamente para clínicas dentales y estéticas, con protocolos que puedes aplicar desde el primer día y pensada para todo el equipo, no solo para el odontólogo. Puedes conocer [quiénes la impartimos](/nosotros/) antes de decidirte.
 

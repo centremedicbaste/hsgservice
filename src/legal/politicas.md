@@ -26,7 +26,7 @@ conservamos y qué derechos tienes sobre ellos.
 
 ## 2. Para qué tratamos tus datos y con qué base legal
 
-#### a) Responder a tus consultas
+### a) Responder a tus consultas
 
 **Qué recogemos:** nombre, nombre de la clínica, correo electrónico, teléfono,
 tipo de consulta y el contenido del mensaje.
@@ -40,7 +40,7 @@ contratar nuestros servicios.
 **Cuánto tiempo:** mientras gestionamos la consulta y hasta un año después. Si
 de la consulta nace una relación comercial, se aplica el apartado siguiente.
 
-#### b) Tramitar el alta de tu clínica como socia
+### b) Tramitar el alta de tu clínica como socia
 
 Si solicitas el alta como socio, a través del formulario de alta o por
 cualquier otro medio, recogemos además la documentación necesaria para
@@ -76,7 +76,7 @@ cumplimiento de obligaciones legales de la entidad (artículo 6.1.c).
 **Es obligatorio facilitarla.** Sin esa documentación no podemos verificar los
 requisitos ni dar de alta a tu clínica.
 
-#### c) Enviarte comunicaciones comerciales
+### c) Enviarte comunicaciones comerciales
 
 **Qué recogemos:** nombre y correo electrónico.
 
@@ -88,7 +88,7 @@ desde el enlace de baja de cada envío o escribiéndonos.
 
 **Cuánto tiempo:** hasta que retires el consentimiento.
 
-#### d) Analizar el uso del sitio web
+### d) Analizar el uso del sitio web
 
 Se trata en la [política de cookies](/legal/cookies/).
 
@@ -118,11 +118,9 @@ juzgados y tribunales** cuando exista una obligación legal.
 Los datos de la documentación de alta se alojan **exclusivamente en servidores
 situados en la Unión Europea**.
 
-El sitio web carga tipografías desde un servicio de terceros que puede recibir
-la dirección IP del visitante y está sujeto a transferencias internacionales
-amparadas en el Marco de Privacidad de Datos UE-EE. UU. Estamos trabajando para
-servir esas tipografías desde nuestro propio dominio y eliminar esa
-transferencia.
+Las tipografías del sitio se sirven **desde nuestro propio dominio**, no desde
+un servicio externo, de modo que la navegación por la web no comunica tu
+dirección IP a ningún tercero por este motivo.
 
 Si aceptas las cookies de análisis, Google puede tratar los datos de medición
 en Estados Unidos al amparo de ese mismo marco. Si las rechazas, no se produce
