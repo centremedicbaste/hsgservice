@@ -1,0 +1,19 @@
+src/blog/franquicia-dental-o-grupo-de-compra.md
+  s_30a9190a4750ad::t_176bb6d3e47023 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63ff1bf3c8510923ee6d4ce59dcdeb02ce85d312",
+  "prompts": {},
+  "sessions": {
+    "s_30a9190a4750ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2509e210-b83e-4c56-a599-f5982f932437",
+        "model": "unknown"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
