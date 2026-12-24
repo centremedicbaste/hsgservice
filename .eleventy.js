@@ -15,8 +15,14 @@ const mdOptions = {
 };
 // Solo ids en los encabezados. Los permalinks generaban un <a> con un espacio
 // por encabezado: invisible, sin nombre accesible y sin utilidad.
+// El slug va sin tildes: por defecto "Cómo empezar" daba #c%C3%B3mo-empezar, que
+// se rompe al copiarlo y queda feo en el índice de los artículos.
+const slugSinTildes = (texto) =>
+  String(texto).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const mdAnchorOpts = {
   permalink: false,
+  slugify: slugSinTildes,
   level: [1, 2, 3, 4],
 };
 module.exports = function (eleventyConfig) {
@@ -109,47 +115,47 @@ module.exports = function (eleventyConfig) {
     // Method A: ✅ ideal para encapsular {% myShortcode %}  dfdfdf  {% endmyShortcode %}
     return `<div class="grid grid--3">${content}</div>`;
   });
-  eleventyConfig.addShortcode("br", function () {
-    // Method A: ✅ ideal para tags de espacios {% br %}
-    return `
-  <br><br><br>
-`;
-  });
-  
   eleventyConfig.addPlugin(embeds);
-  eleventyConfig.setLibrary(
-    "md",
-    markdownIt(mdOptions)
-      .use(markdownItAnchor, mdAnchorOpts)
-      .use(markdownItHighlightJS)
-  );
+  const md = markdownIt(mdOptions)
+    .use(markdownItAnchor, mdAnchorOpts)
+    .use(markdownItHighlightJS);
+  // Una tabla de tres o cuatro columnas no cabe en un móvil y el body lleva
+  // overflow-x:hidden, así que lo que sobraba se cortaba sin forma de verlo. Va
+  // dentro de una caja con scroll propio; el tabindex es para poder desplazarla
+  // con el teclado.
+  md.renderer.rules.table_open = () =>
+    '<div class="tabla" tabindex="0" role="region" aria-label="Tabla de datos"><table>\n';
+  md.renderer.rules.table_close = () => "</table></div>\n";
+  // Los párrafos que empiezan por "**En resumen:**" son la respuesta corta de
+  // la página. Se marcan solos para que salgan destacados.
+  md.core.ruler.push("resumen", (state) => {
+    state.tokens.forEach((t, i) => {
+      if (t.type === "inline" && /^\*\*En resumen:\*\*/.test(t.content) &&
+          state.tokens[i - 1].type === "paragraph_open") {
+        state.tokens[i - 1].attrJoin("class", "resumen");
+      }
+    });
+  });
+  eleventyConfig.setLibrary("md", md);
   eleventyConfig.addPlugin(pluginTOC);
   eleventyConfig.addFilter("postDate", (dateObj) => {
-    return DateTime.fromJSDate(dateObj).toLocaleString(DateTime.DATE_MED);
+    // Sin setLocale salía en inglés ("Dec 21, 2026"), que es el idioma del
+    // servidor de Netlify. Y en UTC, porque el front matter se lee en UTC.
+    return DateTime.fromJSDate(dateObj, { zone: "utc" })
+      .setLocale("es").toLocaleString(DateTime.DATE_FULL);
   });
-  function getIndex(collection, currentSlug) {
-    return collection.findIndex((page) => page.fileSlug === currentSlug);
-  }
-  eleventyConfig.addFilter("nextInCollection", (collection, currentSlug) => {
-    const currentIndex = getIndex(collection, currentSlug);
-    const pages = collection.filter((page, index) => {
-      return index == currentIndex + 1 ? page : false;
-    });
-    return pages.length ? pages[0] : false;
-  });
-  eleventyConfig.addFilter("prevInCollection", (collection, currentSlug) => {
-    const currentIndex = getIndex(collection, currentSlug);
-    const pages = collection.filter((page, index) => {
-      return index == currentIndex - 1 ? page : false;
-    });
-    return pages.length ? pages[0] : false;
-  });
-  eleventyConfig.addFilter("reverseWords", function (value) {
-    if (typeof value === "string") {
-      return value.split("").reverse().join("");
-    }
-    return value;
-  });
+  eleventyConfig.addFilter("fechaIso", (dateObj) =>
+    DateTime.fromJSDate(new Date(dateObj), { zone: "utc" }).toISODate());
+  // Medidas reales de una imagen de /assets, para og:image:width y height.
+  eleventyConfig.addFilter("medidas", (src) => (src ? realSize(src) : null));
+  // "Sigue leyendo": primero los de la misma categoría y luego los más nuevos.
+  eleventyConfig.addFilter("relacionados", (posts, url, categoria, n) =>
+    (posts || [])
+      .filter((p) => p.url !== url)
+      .sort((a, b) =>
+        (b.data.categoria === categoria) - (a.data.categoria === categoria) ||
+        b.date - a.date)
+      .slice(0, n || 3));
   // WebC
   eleventyConfig.addPlugin(eleventyWebcPlugin, {
     components: [

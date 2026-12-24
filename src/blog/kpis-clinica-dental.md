@@ -2,6 +2,7 @@
 title: "KPIs de una clínica dental: qué medir y qué es normal"
 subtitle: Los indicadores que dicen si tu clínica es rentable
 date: 2026-07-24
+updated: 2026-12-24
 description: "Los KPIs clave de una clínica dental: coste de material, tasa de aceptación, ticket medio y ocupación de agenda. Qué medir y cómo interpretarlo."
 eleventyComputed:
   metaTitle: "KPIs de una clínica dental: qué medir cada mes"
@@ -18,6 +19,8 @@ faq:
   - q: "¿Cómo puedo bajar el coste de material sin perder calidad?"
     a: "La vía más eficaz no es consumir menos ni bajar de gama, sino comprar mejor: agrupando el volumen de compra con otras clínicas se consiguen precios que una clínica sola no obtiene, manteniendo exactamente las mismas marcas."
 ---
+**En resumen:** los cuatro KPIs que conviene medir cada mes en una clínica dental son el coste de material sobre facturación (de forma orientativa, entre el 6 % y el 12 %), la tasa de aceptación de presupuestos, el ticket medio por paciente y la ocupación de la agenda. Si hoy no mides nada, empieza por los dos primeros.
+
 Muchas clínicas facturan bien y ganan poco. La diferencia casi nunca se ve en la cuenta de resultados a final de año: se ve **antes**, en un puñado de indicadores. Estos son los que de verdad importan.
 
 > ⚠️ Las horquillas de esta guía son **orientativas** y varían según el tipo de clínica, la especialidad y la zona. Úsalas para situarte, no como norma absoluta.

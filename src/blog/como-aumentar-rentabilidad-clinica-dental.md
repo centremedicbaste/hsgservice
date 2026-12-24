@@ -2,6 +2,7 @@
 title: "Cómo aumentar la rentabilidad de una clínica dental: 7 estrategias"
 subtitle: Estrategias prácticas para mejorar el margen de tu clínica
 date: 2026-06-10
+updated: 2026-12-21
 description: "Cómo mejorar la rentabilidad de una clínica dental: 7 estrategias para reducir el coste de material, financiar a pacientes y aceptar más presupuestos."
 eleventyComputed:
   metaTitle: "Cómo mejorar la rentabilidad de una clínica dental"
@@ -81,7 +82,7 @@ Y cuando la agenda sí necesita pacientes nuevos, empieza por no perder los que 
 
 Competir en solitario contra franquicias y grandes marcas es difícil, y no por una cuestión de calidad clínica: por estructura de costes. Una cadena compra mejor, negocia mejor y amortiza mejor su equipamiento, sencillamente porque tiene volumen.
 
-Formar parte de un grupo como HSG Service te da acceso a mejores precios, [financiación](/financiacion-para-clinicas/), [formación](/formacion/) y [consultoría de gestión](/departamentos/coaching/) que de forma individual no conseguirías, sin perder tu nombre ni tu independencia. Puedes ver [quiénes estamos detrás](/nosotros/) y cómo funciona [la central de compras](/central-de-compras-dental/).
+Formar parte de un grupo como HSG Service te da acceso a mejores precios, [financiación](/financiacion-para-clinicas/), [formación](/formacion/) y [consultoría de gestión](/departamentos/coaching/) que de forma individual no conseguirías, sin perder tu nombre ni tu independencia, que es lo que separa a [una franquicia dental de un grupo de compra](/blog/franquicia-dental-o-grupo-de-compra/). Puedes ver [quiénes estamos detrás](/nosotros/) y cómo funciona [la central de compras](/central-de-compras-dental/).
 
 ---
 

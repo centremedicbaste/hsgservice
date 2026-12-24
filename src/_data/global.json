@@ -38,5 +38,28 @@
       "tel": "+34936612492",
       "texto": "93 661 24 92"
     }
-  }
+  },
+  "sedes": [
+    {
+      "nombre": "Barcelona",
+      "calle": "Av. Diagonal, 442, 3º 2ª",
+      "cp": "08037",
+      "localidad": "Barcelona",
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Sant Boi de Llobregat",
+      "calle": "C/ Riera Basté, 22-24, local 2A",
+      "cp": "08830",
+      "localidad": "Sant Boi de Llobregat",
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Madrid",
+      "calle": "C/ Almagro, 44",
+      "cp": "28010",
+      "localidad": "Madrid",
+      "provincia": "Madrid"
+    }
+  ]
 }

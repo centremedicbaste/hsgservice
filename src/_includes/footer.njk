@@ -1,4 +1,3 @@
-{% import '_globals.njk' as globals %}
 <footer class="site-footer">
   <div class="container section">
     <div class="footer-grid">
@@ -48,9 +47,8 @@
           <strong>Viernes</strong><br>8:00–14:00
         </p>
         <p class="t-small mt-4">
-          {{ globals.direcciones[1].calle }}<br>
-          {{ globals.direcciones[0].calle }}<br>
-          {{ globals.direcciones[2].calle }}, Madrid
+          {% for sede in global.sedes %}{{ sede.calle }}, {{ sede.localidad }}{% if not loop.last %}<br>{% endif %}
+          {% endfor %}
         </p>
       </div>
 

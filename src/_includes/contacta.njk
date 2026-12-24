@@ -1,7 +1,5 @@
 ---
 layout: base.njk
-title: contacta
-
 eleventyComputed:
   metaTitle: "Contacta con HSG Service | Asesoría para tu clínica dental"
   metaDescription: "Contacta con HSG Service. Te asesoramos sin compromiso para mejorar la rentabilidad de tu clínica dental. Llámanos o escríbenos hoy."
@@ -9,55 +7,79 @@ eleventyComputed:
   breadcrumbs:
     - name: "Inicio"
       url: "/"
-    - name: "{{ title }}"
-      url: "{{ page.url }}"
+    - name: "Contacta"
+      url: "/contacta/"
 ---
-{% import '_globals.njk' as globals %}
 {% set heroSmall = true %}
 {% include 'hero.njk' %}
 
 <section class="section bg-white">
   <div class="container">
+    <div class="prose">{{ content | safe }}</div>
+  </div>
+</section>
+
+<section class="section bg-surface">
+  <div class="container">
+    <div class="section-head">
+      <h2>Teléfonos, correo y horario</h2>
+    </div>
     <div class="grid grid--4">
-      <div>
-        <h2 class="t-h4">Direcciones</h2>
-        <p class="t-small mt-4">
-          {{ globals.direcciones[1].calle }}<br><br>
-          {{ globals.direcciones[0].calle }}<br><br>
-          {{ globals.direcciones[2].calle }}, Madrid
-        </p>
+      <div class="card">
+        <h3 class="card__title">Quiero información</h3>
+        <p class="t-small">Comercial: precios de grupo, financiación, formación y alta.<br>
+          <a href="tel:{{ global.telefonos.comercial.tel }}">{{ global.telefonos.comercial.texto }}</a></p>
       </div>
-      <div>
-        <h2 class="t-h4">Horario</h2>
-        <p class="t-small mt-4">
-          <strong>Lunes a jueves</strong><br>8:00–14:00 y 16:00–18:00<br><br>
-          <strong>Viernes</strong><br>8:00–14:00<br><br>
-          Sábado y domingo cerrado
-        </p>
-      </div>
-      <div>
-        <h2 class="t-h4">Email</h2>
-        <p class="t-small mt-4"><a href="mailto:{{ global.email }}">{{ global.email }}</a></p>
-      </div>
-      <div>
-        <h2 class="t-h4">Teléfonos</h2>
-        <p class="t-small mt-4">
-          <strong>Comercial</strong><br>
-          <a href="tel:{{ global.telefonos.comercial.tel }}">{{ global.telefonos.comercial.texto }}</a><br><br>
-          <strong>Oficina</strong><br>
+      <div class="card">
+        <h3 class="card__title">Ya soy socio</h3>
+        <p class="t-small">Oficina: gestiones de tu clínica.<br>
           <a href="tel:{{ global.telefonos.oficina.tel }}">{{ global.telefonos.oficina.texto }}</a><br>
-          <a href="tel:{{ global.telefonos.fijo.tel }}">{{ global.telefonos.fijo.texto }}</a>
+          <a href="tel:{{ global.telefonos.fijo.tel }}">{{ global.telefonos.fijo.texto }}</a></p>
+      </div>
+      <div class="card">
+        <h3 class="card__title">Por escrito</h3>
+        <p class="t-small"><a href="mailto:{{ global.email }}">{{ global.email }}</a><br>
+          <a href="https://wa.me/{{ global.whatsapp | replace('+','') | trim }}" target="_blank" rel="noopener">WhatsApp</a><br>
+          <a href="#seccioncontacta">Formulario de contacto</a></p>
+      </div>
+      <div class="card">
+        <h3 class="card__title">Horario</h3>
+        <p class="t-small">
+          <strong>Lunes a jueves</strong><br>8:00–14:00 y 16:00–18:00<br>
+          <strong>Viernes</strong><br>8:00–14:00
         </p>
       </div>
     </div>
   </div>
 </section>
 
-<div aria-hidden="false">
-  <iframe title="Mapa de la sede de HSG Service en Avinguda Diagonal 442, Barcelona"
-    style="width:100%;height:380px;border:0;display:block" loading="lazy"
-    src="https://maps.google.com/maps?q=Avinguda%20Diagonal%2C%20442%2C%2008037%20Barcelona&t=m&z=15&output=embed&iwloc=near"></iframe>
-</div>
+<section class="section bg-white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Dónde estamos</h2>
+    </div>
+    <div class="grid grid--3">
+      {% for sede in global.sedes %}
+      <div class="card card--outline">
+        <h3 class="card__title">{{ sede.nombre }}</h3>
+        <p class="t-small">{{ sede.calle }}<br>{{ sede.cp }} {{ sede.localidad }}</p>
+        <p class="mt-auto"><a class="link-arrow" target="_blank" rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&amp;query={{ (sede.calle + ', ' + sede.cp + ' ' + sede.localidad) | urlencode }}"
+          aria-label="Cómo llegar a la sede de {{ sede.nombre }}, en Google Maps">Cómo llegar</a></p>
+      </div>
+      {% endfor %}
+    </div>
+
+    {# El mapa no se carga solo: el iframe manda la IP del visitante a Google y
+       deja cookies suyas antes de que haya aceptado nada. Lo pone ui.js cuando
+       se pulsa el botón. #}
+    <div class="mapa mt-8" data-mapa="https://maps.google.com/maps?q=Avinguda%20Diagonal%2C%20442%2C%2008037%20Barcelona&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near"
+         data-mapa-titulo="Mapa de la sede de HSG Service en Avinguda Diagonal 442, Barcelona">
+      <button class="btn btn--ghost" type="button">Ver el mapa de Barcelona</button>
+      <p class="t-small t-mute">Al pulsar se carga Google Maps, que recibe tu dirección IP y puede usar cookies.</p>
+    </div>
+  </div>
+</section>
 
 {% include "faq.njk" %}
 {% include "banner.njk" %}

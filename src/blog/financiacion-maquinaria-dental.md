@@ -2,6 +2,7 @@
 title: "Financiación de maquinaria dental: cómo renovar sin descapitalizarte"
 subtitle: Renueva sillón, escáner o TAC sin gran inversión inicial
 date: 2026-07-03
+updated: 2026-12-24
 description: "¿Necesitas renovar el sillón, el escáner o el TAC de tu clínica? Opciones para financiar maquinaria dental y renovar equipos sin descapitalizar la clínica."
 eleventyComputed:
   metaTitle: "Financiación de maquinaria dental para clínicas"
@@ -22,6 +23,8 @@ faq:
   - q: "¿Los socios de una central de compras financian en mejores condiciones?"
     a: "En una agrupación, sí, porque las condiciones se negocian con el volumen conjunto de todas las clínicas asociadas y no con el de una sola. Además, el precio de compra del equipo también sale negociado, de modo que el ahorro se produce en los dos lados de la operación."
 ---
+**En resumen:** para renovar maquinaria dental sin vaciar la caja hay tres vías: préstamo si quieres quedarte el equipo muchos años, leasing si buscas una opción de compra al final y renting para tecnología que envejece rápido. El plazo debe ajustarse a la vida útil del equipo, y lo que se compara es el coste total, no la cuota.
+
 Renovar la maquinaria de una clínica dental —sillón, escáner intraoral, TAC, autoclave— supone inversiones de miles de euros. Pagarlas al contado descapitaliza la clínica justo donde más duele: la tesorería. La **financiación de maquinaria dental** permite renovar equipos pagando una cuota mensual asumible mientras el propio equipo genera ingresos.
 
 ## ¿Por qué financiar en lugar de pagar al contado?

@@ -2,13 +2,13 @@
 layout: legales
 title: Política de cookies
 author: HSG Service
-date: 2026-11-04
+date: 2026-12-24
 tags: ["legal"]
 imageAlt: Política de cookies de HSG Service
 description: "Información legal de HSG Service."
 ---
 
-**Última actualización:** 4 de noviembre de 2026
+**Última actualización:** 24 de diciembre de 2026
 
 ## 1. Qué es una cookie
 
@@ -25,23 +25,34 @@ General de Protección de Datos. El responsable es
 
 ## 2. Qué cookies usa esta web
 
-Solo dos cosas, y una de ellas depende de ti.
-
 ### a) Tu propia decisión sobre las cookies
 
-Cuando aceptas o rechazas en el aviso, guardamos esa respuesta en el
-almacenamiento local de tu navegador. Es lo único que nos permite no volver a
-preguntarte en cada página.
+Cuando respondes al aviso guardamos tu elección en cookies propias. Es lo que
+nos permite respetarla y no volver a preguntarte en cada página.
 
-| | |
-|---|---|
-| **Nombre** | `hsg-cookies` |
-| **Tipo** | Almacenamiento local, propio |
-| **Finalidad** | Recordar si has aceptado o rechazado la medición |
-| **Duración** | Hasta que borres los datos del navegador |
-| **Consentimiento** | No lo necesita: es imprescindible para respetar tu elección (art. 22.2 LSSI) |
+| Nombre | Tipo | Finalidad | Duración |
+|---|---|---|---|
+| `cookie_consent` | Propia | Recordar que ya has respondido al aviso | 1 año |
+| `cookie_necessary` | Propia | Registrar la categoría técnica, siempre activa | 1 año |
+| `cookie_analytics` | Propia | Recordar si has aceptado la medición | 1 año |
+| `cookie_marketing` | Propia | Recordar si has aceptado la publicidad | 1 año |
 
-### b) Medición del uso de la web — solo si la aceptas
+Si respondiste a una versión anterior de este aviso, tu navegador puede conservar `hsg-cookies` en el almacenamiento local, con la misma finalidad.
+
+### b) De dónde llega tu visita
+
+Mientras tienes abierta la pestaña guardamos en el almacenamiento de sesión de
+tu navegador la página por la que entraste y el canal del que venías (por
+ejemplo, un buscador o una campaña). Si nos escribes por el formulario, ese dato
+viaja con tu mensaje para saber qué canal funciona. Si no nos escribes, no sale
+de tu navegador salvo que hayas aceptado la medición.
+
+| Nombre | Tipo | Finalidad | Duración |
+|---|---|---|---|
+| `hsg-origen` | Almacenamiento de sesión, propio | Página de entrada y canal | Hasta cerrar la pestaña |
+| `baste_atrib` | Almacenamiento de sesión, propio | Canal y campaña de la visita | Hasta cerrar la pestaña |
+
+### c) Medición del uso de la web — solo si la aceptas
 
 Usamos **Google Analytics 4** para saber cuántas personas visitan la web, qué
 páginas leen y desde dónde llegan. Nos sirve para decidir qué contenido
@@ -59,8 +70,8 @@ web funciona exactamente igual.
 **Quién trata los datos:** Google Ireland Limited, como encargado del
 tratamiento. Google Analytics 4 **no almacena tu dirección IP**: la usa para
 deducir el país y la descarta. No cruzamos esos datos con los que nos das en
-los formularios, ni los usamos para publicidad: las categorías de publicidad y
-personalización están denegadas de forma permanente en nuestra configuración.
+los formularios. Las señales de publicidad y personalización están denegadas
+salvo que actives la categoría «Publicidad».
 
 **Cuánto se conservan:** hemos fijado la retención en **14 meses**, el máximo
 que permite la herramienta.
@@ -69,34 +80,45 @@ que permite la herramienta.
 Unidos, al amparo del Marco de Privacidad de Datos UE-EE. UU., del que Google
 LLC está certificada.
 
+### d) Publicidad — solo si la aceptas
+
+El panel de preferencias incluye la categoría «Publicidad», pensada para medir
+campañas. **Hoy la web no instala ninguna cookie publicitaria**, aunque la
+actives. Si empezamos a usarlas, aparecerán aquí con su nombre y su duración.
+
+### e) Mapa de la página de contacto
+
+El mapa de Google **no se carga solo**. Si pulsas «Ver el mapa», tu navegador se
+conecta con Google Maps, que recibe tu dirección IP y puede instalar sus propias
+cookies. Si no lo pulsas, no hay ninguna conexión.
+
 ## 3. Lo que esta web no hace
 
 Para que quede claro, porque muchas políticas de cookies dicen lo contrario
 por copiar plantillas:
 
-- **No usamos cookies de publicidad** ni de perfilado comercial.
+- **No instalamos cookies de publicidad** ni de perfilado comercial.
 - **No compartimos** datos de navegación con redes sociales ni con anunciantes.
 - **No hay botones ni contenidos incrustados** de redes sociales que te
   rastreen.
 - **No vendemos** datos a nadie.
 
-La web carga tipografías desde Google Fonts, que no instala cookies pero sí
-recibe tu dirección IP al servir el archivo. Estamos trabajando para servirlas
-desde nuestro propio dominio y eliminar también esa conexión.
+Las tipografías se sirven desde nuestro propio dominio, así que leer la web no
+comunica tu dirección IP a ningún tercero por ese motivo.
 
 ## 4. Cómo aceptar, rechazar o cambiar de opinión
 
-Al entrar por primera vez verás un aviso con dos botones, **Aceptar** y
-**Rechazar**, con el mismo peso: rechazar es igual de fácil y de rápido que
-aceptar.
+Al entrar por primera vez verás un aviso con **Aceptar**, **Rechazar** y
+**Configurar**, para elegir por categorías. Rechazar es igual de fácil y de
+rápido que aceptar.
 
 Para cambiar tu decisión en cualquier momento, usa el enlace
 **[Preferencias de cookies](#cookies)** que hay en el pie de todas las
-páginas. Volverá a aparecer el aviso y tu nueva respuesta sustituirá a la
+páginas. Se abrirá el panel de categorías y tu nueva respuesta sustituirá a la
 anterior.
 
-Si retiras el consentimiento, dejamos de cargar Google Analytics de inmediato.
-Las cookies que ya estuvieran puestas puedes borrarlas desde tu navegador:
+Si retiras el consentimiento, dejamos de enviar datos a Google Analytics y
+borramos sus cookies. También puedes borrarlas tú desde el navegador:
 
 - [Chrome](https://support.google.com/chrome/answer/95647)
 - [Firefox](https://support.mozilla.org/es/kb/Borrar%20cookies)

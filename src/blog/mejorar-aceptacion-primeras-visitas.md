@@ -2,6 +2,7 @@
 title: "Cómo mejorar la aceptación de primeras visitas en tu clínica"
 subtitle: Protocolo para convertir más primeras visitas en tratamientos
 date: 2026-06-30
+updated: 2026-12-24
 description: "La primera visita decide si el paciente acepta el tratamiento. Protocolo práctico para mejorar la aceptación de primeras visitas en tu clínica."
 eleventyComputed:
   metaTitle: "Cómo mejorar la aceptación de primeras visitas"
@@ -22,6 +23,8 @@ faq:
   - q: "¿Cuánto tiempo debe durar una primera visita?"
     a: "El suficiente para explorar, diagnosticar, explicar y presentar el plan sin prisa. Comprimir una primera visita para encajar más pacientes suele salir caro: se gana un hueco en la agenda y se pierde un tratamiento completo."
 ---
+**En resumen:** para que se acepten más primeras visitas, prepara la visita antes de que llegue el paciente, adapta la explicación a su perfil, presenta el plan completo antes que el precio, traduce el importe a cuota mensual, implica a todo el equipo y acuerda cuándo volverás a llamar. Mide antes tu tasa de aceptación para saber si mejora.
+
 La **primera visita** es el momento en el que se gana o se pierde al paciente. No depende solo del odontólogo: intervienen la recepción, la organización de la agenda y la forma de presentar el plan de tratamiento. Con un buen protocolo, la tasa de aceptación puede subir varios puntos.
 
 Y subir la aceptación es, con diferencia, **la palanca más barata que tiene una clínica**. No exige más pacientes, ni más horas, ni más inversión en publicidad. Exige convertir mejor a los que ya entran por la puerta.

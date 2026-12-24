@@ -41,9 +41,14 @@ exports.handler = async (event) => {
     mensaje: mensajeCompleto(d),
     // En HSG el formulario pide la clínica del interesado (es B2B)
     empresa: d.clinica,
-    // Netlify añade la página desde la que se envió el formulario
-    pagina: d.referrer,
+    // La página por la que entró; si falta, la que envió el formulario, que la
+    // añade Netlify
+    pagina: d["pagina-origen"] || d.referrer,
     origen: "web",
+    // De qué canal y campaña llegó (los rellena origen-lead.njk). Citapanel
+    // usa el canal como origen del lead y con él calcula el coste por canal.
+    "origen-canal": d["origen-canal"],
+    "origen-campana": d["origen-campana"],
     formulario: payload.form_name,
     // El id del envío: si Netlify reintenta, Citapanel no lo duplica
     referencia: payload.id ? `netlify:${payload.id}` : undefined,
@@ -90,6 +95,7 @@ async function avisoDeReserva(d, formulario) {
     d.telefono && `Teléfono: ${escapar(d.telefono)}`,
     d.email && `Email: ${escapar(d.email)}`,
     d.mensaje && `Mensaje: ${escapar(String(d.mensaje).slice(0, 600))}`,
+    d["origen-canal"] && `Canal: ${escapar([d["origen-canal"], d["origen-campana"]].filter(Boolean).join(" · "))}`,
   ].filter((l) => l !== undefined && l !== null && l !== false && l !== "");
   try {
     const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

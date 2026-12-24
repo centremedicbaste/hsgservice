@@ -1,6 +1,22 @@
 ---
 layout: base.njk
-title: Nosotros
+title: Quiénes somos en HSG Service
+tipoPagina: AboutPage
+updated: 2026-12-24
+# Salen en las tarjetas del equipo y en los datos estructurados (Person).
+personas:
+  - id: joan-chavarria
+    nombre: "Joan Chavarría"
+    cargo: "Fundador y CEO"
+    texto: "23 años dirigiendo consultas. Dirige al equipo de expertos para satisfacer las necesidades de los socios."
+  - id: marisol-cabanas
+    nombre: "Marisol Cabañas"
+    cargo: "Directora y gerente"
+    texto: "Responsable de la dirección y gestión diaria de HSG Service."
+  - id: tamires-silva
+    nombre: "Tamires Silva"
+    cargo: "Formación"
+    texto: "Responsable del departamento de formación y de las masterclasses."
 subtitle: La plataforma que une clínicas privadas desde 2012
 permalink: /nosotros/
 image: /assets/static/nosotros/nosotros-1.webp
@@ -15,7 +31,7 @@ eleventyComputed:
       url: "/nosotros/"
 ---
 {% set heroSmall = true %}
-{% set eyebrow = "Quiénes somos" %}
+{% set eyebrow = "Nosotros" %}
 {% include 'hero.njk' %}
 
 <section class="section bg-white">
@@ -74,21 +90,13 @@ eleventyComputed:
       </p>
     </div>
     <div class="grid grid--3">
-      <div class="card">
-        <h3 class="card__title">Joan Chavarría</h3>
-        <p class="t-small t-mute">Fundador y CEO</p>
-        <p class="card__text">23 años dirigiendo consultas. Dirige al equipo de expertos para satisfacer las necesidades de los socios.</p>
+      {% for p in personas %}
+      <div class="card" id="{{ p.id }}">
+        <h3 class="card__title">{{ p.nombre }}</h3>
+        <p class="t-small t-mute">{{ p.cargo }}</p>
+        <p class="card__text">{{ p.texto }}</p>
       </div>
-      <div class="card">
-        <h3 class="card__title">Marisol Cabañas</h3>
-        <p class="t-small t-mute">Directora y gerente</p>
-        <p class="card__text">Responsable de la dirección y gestión diaria de HSG Service.</p>
-      </div>
-      <div class="card">
-        <h3 class="card__title">Tamires Silva</h3>
-        <p class="t-small t-mute">Formación</p>
-        <p class="card__text">Responsable del departamento de formación y de las masterclasses.</p>
-      </div>
+      {% endfor %}
     </div>
   </div>
 </section>

@@ -2,6 +2,7 @@
 title: "Cuánto cuesta abrir una clínica dental: guía de costes"
 subtitle: Inversión inicial, partidas y cómo financiarla
 date: 2026-07-22
+updated: 2026-12-24
 description: "Guía de costes para abrir una clínica dental: obra, equipamiento, licencias, software y circulante. Partidas orientativas y cómo financiar la inversión inicial."
 eleventyComputed:
   metaTitle: "Cuánto cuesta abrir una clínica dental | HSG Service"
@@ -20,6 +21,8 @@ faq:
   - q: "¿Cómo puedo reducir la inversión inicial?"
     a: "Comprando el equipamiento y el material a precio de grupo a través de una central de compras, financiando la maquinaria en lugar de pagarla al contado, y priorizando la inversión: primero lo que genera ingresos desde el primer día y después lo accesorio."
 ---
+**En resumen:** abrir una clínica dental en España cuesta, de forma orientativa, desde unos 80.000 € hasta 300.000-400.000 €, según los gabinetes, el estado del local y la tecnología. Las partidas grandes son la obra y el equipamiento, y la que más proyectos hunde es el circulante: el dinero para pagar gastos fijos mientras la agenda se llena.
+
 Es la primera pregunta que se hace cualquier odontólogo que quiere dejar de trabajar por cuenta ajena. La respuesta honesta es: **depende de cuántos gabinetes, en qué local y con qué nivel de tecnología**. Pero sí se puede acotar.
 
 En el sector se maneja una horquilla amplia que va **desde unos 80.000 € hasta 300.000-400.000 €**. Vamos a desglosarla para que puedas situar tu proyecto.
@@ -64,9 +67,9 @@ La otra gran partida. Lo esencial por gabinete:
 Se olvida sistemáticamente y siempre aparece:
 
 - **Licencia de actividad** del ayuntamiento.
-- **Autorización sanitaria** de la comunidad autónoma (obligatoria para poder abrir).
+- **Autorización sanitaria** de la comunidad autónoma, obligatoria para poder abrir. Las bases las fija el [Real Decreto 1277/2003](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-19572), que incluye las clínicas dentales entre los centros sanitarios.
 - **Proyecto técnico** y dirección de obra.
-- Declaración de **instalación radiactiva** para los equipos de rayos.
+- Declaración de la **instalación de rayos X** ante la comunidad autónoma. No se puede poner en marcha hasta que notifiquen su inscripción en el registro ([Real Decreto 1085/2009](https://www.boe.es/buscar/act.php?id=BOE-A-2009-11932)).
 - Alta de autónomo o constitución de sociedad, colegiación y **seguro de responsabilidad civil**.
 
 > Los plazos administrativos son lentos. Cuenta con meses, no semanas, y con pagar alquiler mientras tanto.

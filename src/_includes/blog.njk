@@ -8,23 +8,45 @@ layout: base.njk
 <article class="section bg-white">
   <div class="container">
     <div class="prose">
-      <p class="t-small t-mute">{{ page.date | postDate }}{% if author %} · {{ author }}{% endif %}</p>
+      <p class="t-small t-mute">
+        {%- if author %}Por <a href="/nosotros/">{{ author }}</a> · {% endif -%}
+        Publicado el <time datetime="{{ date | fechaIso }}">{{ date | postDate }}</time>
+        {%- if updated %} · Actualizado el <time datetime="{{ updated | fechaIso }}">{{ updated | postDate }}</time>{% endif -%}
+      </p>
+      {# Índice solo con los H2. Cerrado de entrada: en móvil empujaría el
+         artículo fuera de la primera pantalla. #}
+      {% set indice = content | toc({ tags: ["h2"], wrapper: "div", wrapperClass: "indice__lista", ul: true }) %}
+      {% if indice %}
+      <details class="indice">
+        <summary>En este artículo</summary>
+        {{ indice | safe }}
+      </details>
+      {% endif %}
       {{ content | safe }}
-    </div>
 
-    {% set next = collections.blog | nextInCollection(page.fileSlug) %}
-    {% set previous = collections.blog | prevInCollection(page.fileSlug) %}
-    {% if next or previous %}
-    <nav class="prose mt-8" aria-label="Más artículos">
-      <hr>
-      <div class="grid grid--2">
-        {% if previous %}<a class="link-arrow" href="{{ previous.url }}">{{ previous.data.title }}</a>{% endif %}
-        {% if next %}<a class="link-arrow" href="{{ next.url }}">{{ next.data.title }}</a>{% endif %}
-      </div>
-    </nav>
-    {% endif %}
+      {% set oferta = ofertas[categoria] or ofertas["Gestión dental"] %}
+      <aside class="oferta" aria-label="Servicio relacionado">
+        <p class="oferta__tit">{{ oferta.titulo }}</p>
+        <p>{{ oferta.texto }}</p>
+        <p><a class="btn" href="{{ oferta.url }}">{{ oferta.boton }}</a></p>
+      </aside>
+    </div>
   </div>
 </article>
 
 {% include "faq.njk" %}
+
+{# Antes había anterior/siguiente por fecha, que juntaba temas sin relación y
+   dejaba artículos con tres enlaces entrantes. #}
+<section class="section bg-surface">
+  <div class="container">
+    <div class="section-head"><h2>Sigue leyendo</h2></div>
+    <ul class="grid grid--3">
+      {% for post in collections.post | relacionados(page.url, categoria, 3) %}
+        {% include 'blog-loop.njk' %}
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
 {% include "banner.njk" %}
