@@ -1,0 +1,115 @@
+.eleventy.js
+  s_22f07213de662d::t_3cfd9ef25d7919 18-22,25,119-136,139-145,147-158
+docs/decisiones-seo.md
+  s_22f07213de662d::t_1282893c62eb98 7,39-43,94-149
+docs/owners-seo.md
+  s_22f07213de662d::t_37ad3eec8b6649 86-89
+docs/pendientes.md
+  s_22f07213de662d::t_bb205c1e7b345e 1-39
+netlify/functions/submission-created.js
+  s_22f07213de662d::t_e1bb0f8756b48a 44-46,48-51,98
+package-lock.json
+  s_22f07213de662d::t_655aedd8461acf 14
+package.json
+  s_22f07213de662d::t_8c401e85fc2877 23
+src/_data/global.json
+  s_22f07213de662d::t_bd65beaa0129dd 41-64
+src/_data/ofertas.js
+  s_22f07213de662d::t_03d709d16bd865 1-52
+src/_headers
+  s_22f07213de662d::t_3f991ce3d31ea8 19-21
+src/_includes/banner.njk
+  s_22f07213de662d::t_cc74fc06609910 54-59,71-73,77,86-93
+src/_includes/base.njk
+  s_22f07213de662d::t_252092d46c945b 11-18,61,66-75,107-130,133-136,139-154,192-193,213-251,271-273,277
+src/_includes/blog.njk
+  s_22f07213de662d::t_92c38b7a9d371f 11-24,27-33,38-51
+src/_includes/contacta.njk
+  s_22f07213de662d::t_842ecd85491255 10-11,18-26,28-31,33-37,39-43,45-49,56-82
+src/_includes/faq.njk
+  s_22f07213de662d::t_f48d5ed7b2bea1 11,13-14
+src/_includes/footer.njk
+  s_22f07213de662d::t_4055a2e71a337b 50-51
+src/_redirects
+  s_22f07213de662d::t_045dcf4ead92bd 3-9
+src/assets/css/ds.css
+  s_22f07213de662d::t_6e2afbb88da1cc 69-71,171-175,449-451,460-461,866-868,894,903,919-925,986-987,1015-1038,1077-1079,1142,1160,1421
+src/assets/js/ui.js
+  s_22f07213de662d::t_57cfef5278b9ae 21-43
+src/blog/central-de-compras-dental.md
+  s_22f07213de662d::t_33f4c6225f3686 5,26,87-88
+src/blog/como-aumentar-primeras-visitas-clinica-dental.md
+  s_22f07213de662d::t_c7622a2c8a8b4a 5
+src/blog/como-aumentar-rentabilidad-clinica-dental.md
+  s_22f07213de662d::t_ae14df896435c1 5,85
+src/blog/cuanto-cuesta-abrir-una-clinica-dental.md
+  s_22f07213de662d::t_a21bdefacac50a 5,24-25,70,72
+src/blog/escaner-intraoral-clinica-dental.md
+  s_22f07213de662d::t_c0f07376c5590e 5,26-27
+src/blog/financiacion-maquinaria-dental.md
+  s_22f07213de662d::t_fcadf79176685b 5,26-27
+src/blog/financiar-tratamientos-dentales-pacientes.md
+  s_22f07213de662d::t_e1cbc475ae099f 5,28-29
+src/blog/franquicia-dental-o-grupo-de-compra.md
+  s_22f07213de662d::t_b73e7df8964e0f 5,26-27,89
+src/blog/kpis-clinica-dental.md
+  s_22f07213de662d::t_a7dee6a4c7f5a1 5,22-23
+src/blog/mejorar-aceptacion-primeras-visitas.md
+  s_22f07213de662d::t_e5189f3234f2d2 5,26-27
+src/blog/ortodoncia-invisible-clinica-dental.md
+  s_22f07213de662d::t_13d56ea01e1cbd 5,26-27
+src/blog/protocolo-primera-visita-dental.md
+  s_22f07213de662d::t_b6f590fd6d1b49 5,24-25
+src/departamentos/coaching.md
+  s_22f07213de662d::t_99671f0482a077 22-23,33-36,38-41,44-54,56-60,62,64-66,70,72-74,76,78
+src/departamentos/implantes.md
+  s_22f07213de662d::t_2424e2dc53803f 2,22-23,31-36,38-84,86,88,90-92,94
+src/departamentos/maquinaria.md
+  s_22f07213de662d::t_73a4a6534cc175 21-22,30-33,35,37,39-44,48-54,56,60,62-66,68-70,72-78
+src/departamentos/ortodoncia.md
+  s_22f07213de662d::t_8cf8b90ec5c2f6 22-23,31-34,36,38,40-45,49-64,71-77
+src/legal/cookies.md
+  s_22f07213de662d::t_75cc3412f0181b 5,11,30-38,40,42-55,73-74,83-94,100,106-107,111-113,117,120-121
+src/llms.njk
+  s_22f07213de662d::t_822ab3b6c6c62b 21-29,33-35,38-40
+src/pages/blog.njk
+  s_22f07213de662d::t_c246e29e48251f 4
+src/pages/central-de-compras-dental.njk
+  s_22f07213de662d::t_5f11e378f6670d 20-21,80,102-143
+src/pages/clinicas-esteticas.njk
+  s_22f07213de662d::t_7458ec9ae026bb 20-21,31-36,98-134
+src/pages/contacta.md
+  s_22f07213de662d::t_28602c8a150011 3-4,6-21,23,25,27-30,32
+src/pages/departamentos.njk
+  s_22f07213de662d::t_bfb68d996de4d0 3-4
+src/pages/financiacion-clinicas.njk
+  s_22f07213de662d::t_2cfcf732e76b57 3,26
+src/pages/formacion.njk
+  s_22f07213de662d::t_b10fad080f350f 20-32,53,223
+src/pages/index.njk
+  s_22f07213de662d::t_cc2a332e423897 5,130-134
+src/pages/nosotros.njk
+  s_22f07213de662d::t_7432e41ceaa6b3 3-19,34,93-97,99
+src/pages/tramitar.njk
+  s_22f07213de662d::t_7ce0d44428a834 3,17
+src/robots.njk
+  s_22f07213de662d::t_8c08e0a91ee363 6-7,21,25,27-29
+src/sitemap.njk
+  s_22f07213de662d::t_011c7f7c878bda 5-7,10-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "305f0fa3d5ebb712c4cafd65ead85e24e7f15de0",
+  "prompts": {},
+  "sessions": {
+    "s_22f07213de662d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e10a95-1dd1-4397-b94b-b383ff5c41bf",
+        "model": "unknown"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
