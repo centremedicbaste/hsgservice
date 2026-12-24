@@ -1,4 +1,3 @@
-{% import '_globals.njk' as globals %}
 <section class="section bg-surface" id="seccioncontacta">
   <div class="container">
     <div class="grid grid--sidebar">
@@ -52,13 +51,12 @@
             <label for="consulta">Tipo de consulta</label>
             <div class="select">
               <select id="consulta" name="consulta">
-                <option value="" disabled selected>Selecciona una opción</option>
-                <option>Consulta general</option>
-                <option>Central de compras</option>
-                <option>Financiación</option>
-                <option>Maquinaria y escáneres</option>
-                <option>Masterclass Primeras visitas</option>
-                <option>Masterclass Técnicas avanzadas</option>
+                {# `consulta` viene del front matter de cada página de servicio:
+                   quien escribe desde Implantes ya llega con Implantes elegido. #}
+                <option value="" disabled{% if not consulta %} selected{% endif %}>Selecciona una opción</option>
+                {% for op in ["Consulta general", "Alta como socio", "Central de compras", "Implantes y depósito dental", "Financiación", "Maquinaria y escáneres", "Ortodoncia invisible", "Consultoría y gestión", "Clínica estética, capilar o reproductiva", "Masterclass Primeras visitas", "Masterclass Técnicas avanzadas"] -%}
+                <option{% if consulta == op %} selected{% endif %}>{{ op }}</option>
+                {% endfor %}
               </select>
             </div>
           </div>
@@ -70,11 +68,13 @@
 
           <div class="field">
             <label for="telefono">Teléfono</label>
-            <input class="input" id="telefono" name="telefono" type="tel" autocomplete="tel">
+            {# Obligatorio: el texto de al lado promete una llamada, y sin
+               teléfono el lead no se podía atender como se le dice. #}
+            <input class="input" id="telefono" name="telefono" type="tel" autocomplete="tel" required>
           </div>
 
           <div class="field">
-            <label for="mensaje">Tu mensaje</label>
+            <label for="mensaje">Tu mensaje (opcional)</label>
             <textarea class="textarea" id="mensaje" name="mensaje"></textarea>
           </div>
 
@@ -83,6 +83,14 @@
               <input type="checkbox" name="politicas" required>
               <span>Acepto la <a href="/legal/politicas/">política de privacidad</a>.</span>
             </label>
+            {# Primera capa informativa (art. 11 LOPDGDD). Resume lo que ya dice
+               la política de privacidad; si cambia allí, se cambia aquí. #}
+            <p class="t-legal">
+              Responsable: {{ global.empresa_legal }}. Finalidad: responder a tu consulta.
+              Base legal: tu consentimiento. Puedes acceder a tus datos, rectificarlos,
+              suprimirlos y ejercer el resto de tus derechos en
+              <a href="mailto:{{ global.email }}">{{ global.email }}</a>.
+            </p>
           </div>
 
           <button class="btn btn--full" type="submit">Enviar</button>

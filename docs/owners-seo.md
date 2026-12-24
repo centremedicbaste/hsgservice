@@ -83,6 +83,10 @@ estudio de palabras clave que lo respalde: formación, coaching y consultoría,
 maquinaria, implantes, ortodoncia y clínicas estéticas. Se asignan cuando esté
 hecho el KWR transaccional.
 
+Mientras tanto, cada artículo enlaza con un bloque fijo a la landing de su tema.
+La correspondencia está en `src/_data/ofertas.js` y va por `categoria`: si se
+crea una categoría nueva, se añade allí.
+
 ## URLs antiguas
 
 Comprobadas el 21/12/2026, las dos correctas: 1:1, directas, sin cadenas.

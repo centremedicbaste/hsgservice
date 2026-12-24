@@ -2,6 +2,7 @@
 title: "Cómo financiar tratamientos dentales a tus pacientes"
 subtitle: Aumenta la aceptación de presupuestos con financiación
 date: 2026-06-24
+updated: 2026-12-24
 description: "Cómo ofrecer financiación a tus pacientes sin asumir el riesgo de impago: plazos de 3 a 72 meses y la clínica cobra en 24-48 h."
 eleventyComputed:
   metaTitle: "Cómo ofrecer financiación dental a tus pacientes"
@@ -24,6 +25,8 @@ faq:
   - q: "¿Sirve la financiación para clínicas que no son dentales?"
     a: "Sí. Funciona igual en clínicas estéticas, capilares y de fecundación humana asistida, porque comparten el mismo patrón: tratamientos de importe medio alto y una decisión que el paciente tiende a aplazar."
 ---
+**En resumen:** para ofrecer financiación a tus pacientes, presenta primero el tratamiento completo, traduce el importe a cuota mensual desde el principio y tramita la solicitud en la misma visita. Trabaja con varias entidades, comprueba que ellas asuman el impago y no la clínica, y no la dejes como último recurso cuando el paciente ya ha dicho que no.
+
 El precio es la principal razón por la que un paciente no acepta un tratamiento. **Ofrecer financiación dental** convierte una cifra que asusta en una cuota mensual asumible, y eso se traduce directamente en más presupuestos aceptados. Las condiciones concretas (importes, plazos y días hasta el abono) están en nuestra página de [financiación de pacientes dentales para clínicas](/financiacion-para-clinicas/); aquí nos centramos en cómo ofrecerla bien.
 
 Pero la financiación no funciona sola. Funciona cuando está integrada en cómo se presenta el plan de tratamiento. Una clínica que tiene financiación contratada y la menciona solo cuando el paciente protesta por el precio está desaprovechando la mayor parte de su efecto.

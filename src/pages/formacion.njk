@@ -11,13 +11,25 @@ image: /assets/static/formacion/master1.webp
 eleventyComputed:
   metaTitle: "Formación para clínicas dentales | HSG Service"
   metaDescription: "Masterclasses de primeras visitas y técnicas de venta para clínicas dentales. Formación en vivo, con certificado, para aceptar más presupuestos."
-  metaKeywords: "formación dental, masterclass primeras visitas, técnicas de venta dental, neuroventa, formación clínicas dentales"
   metaRobots: "index, follow"
   breadcrumbs:
     - name: "Inicio"
       url: "/"
     - name: "Formación"
       url: "/formacion/"
+consulta: Masterclass Primeras visitas
+updated: 2026-12-24
+# Datos estructurados (Course). El precio también está escrito en la página: si
+# cambia, se cambia en los dos sitios y en llms.njk.
+cursos:
+  - id: primeras-visitas
+    nombre: "Masterclass de primeras visitas"
+    precio: 265
+    texto: "Formación en directo para todo el equipo de la clínica: perfil del paciente, protocolo de primera visita, presentación del plan de tratamiento y formas de pago. Incluye certificado de participación."
+  - id: tecnicas-avanzadas
+    nombre: "Masterclass de técnicas avanzadas en venta de servicios sanitarios"
+    precio: 265
+    texto: "Siete módulos en directo sobre neuroventa, investigación, empatía, cierre y dirección de venta, con taller práctico. Incluye certificado de participación."
 faq:
   - q: "¿A quién va dirigida la formación en primeras visitas?"
     a: "A todo el equipo de la clínica dental: odontólogos, gerentes, recepción y auxiliares. La aceptación de un tratamiento no depende solo del odontólogo, sino de toda la cadena desde que el paciente llama hasta que se va."
@@ -38,7 +50,7 @@ faq:
     <div class="grid grid--sidebar">
       <div>
         <span class="eyebrow">Masterclass</span>
-        <h2>Primeras visitas</h2>
+        <h2 id="primeras-visitas">Primeras visitas</h2>
         <p class="t-lead mt-4">
           Crea tu propio sistema de generación de primeras visitas automatizado.
         </p>
@@ -208,7 +220,7 @@ faq:
       </div>
       <div>
         <span class="eyebrow">Masterclass</span>
-        <h2>Técnicas avanzadas en venta de servicios sanitarios</h2>
+        <h2 id="tecnicas-avanzadas">Técnicas avanzadas en venta de servicios sanitarios</h2>
         <p class="t-lead mt-4">
           Los hábitos, necesidades y decisiones de los pacientes han cambiado. Es hora de
           analizarlos a fondo para hacerlos felices.

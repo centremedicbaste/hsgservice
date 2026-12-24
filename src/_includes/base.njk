@@ -2,20 +2,25 @@
 <html lang="{{global.lang}}">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="{{global.search_console}}" />
 
   {# --- Título y descripción (con fallback al global) --- #}
   {%- set pageTitle = (metaTitle or title or global.seo_title) | trim -%}
   {%- set pageDescription = (metaDescription or description or global.seo_description) | trim -%}
-  {%- set pageImage = global.website + (image or "/assets/static/home/gabinete-clinica-dental.webp") -%}
+  {%- set rutaImagen = image or "/assets/static/home/gabinete-clinica-dental.webp" -%}
+  {%- set pageImage = global.website + rutaImagen -%}
+  {%- set medidasImagen = rutaImagen | medidas -%}
+  {# `updated` es la fecha del último cambio de contenido y se escribe a mano en
+     el front matter. No se saca de page.date: sin `date`, Eleventy da la hora
+     del fichero, que en Netlify es la del despliegue, y eso anunciaba como
+     nuevas todas las páginas en cada publicación. #}
+  {%- set fechaCambio = updated or date -%}
   {%- set pageUrl = global.website + (page.url | url) -%}
 
   <title>{{ pageTitle }}</title>
   <meta name="robots" content="{{ (metaRobots or 'index, follow') | trim }}">
   <meta name="description" content="{{ pageDescription }}">
-  {% if metaKeywords %}<meta name="keywords" content="{{ metaKeywords | trim }}">{% endif %}
   <meta name="author" content="{{ global.empresa_legal }}">
   <meta name="theme-color" content="#013763">
 
@@ -53,11 +58,21 @@
   {# --- Open Graph --- #}
   <meta property="og:site_name" content="HSG Service">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{ 'article' if articleSchema else 'website' }}">
   <meta property="og:title" content="{{ pageTitle }}">
   <meta property="og:description" content="{{ pageDescription }}">
   <meta property="og:url" content="{{ pageUrl }}">
   <meta property="og:image" content="{{ pageImage }}">
+  {%- if medidasImagen %}
+  <meta property="og:image:width" content="{{ medidasImagen.width }}">
+  <meta property="og:image:height" content="{{ medidasImagen.height }}">
+  {%- endif %}
+  <meta property="og:image:alt" content="{{ imageAlt or pageTitle }}">
+  {%- if articleSchema %}
+  <meta property="article:published_time" content="{{ date | fechaIso }}">
+  <meta property="article:modified_time" content="{{ fechaCambio | fechaIso }}">
+  <meta property="article:section" content="{{ categoria }}">
+  {%- endif %}
 
   {# --- Twitter Cards --- #}
   <meta name="twitter:card" content="summary_large_image">
@@ -89,14 +104,54 @@
         "vatID": "{{ global.empresa_dni }}",
         "foundingDate": "2012",
         "areaServed": { "@type": "Country", "name": "España" },
+        "founder": {
+          "@type": "Person",
+          "@id": "{{ global.website }}/nosotros/#joan-chavarria",
+          "name": "Joan Chavarría",
+          "jobTitle": "Fundador y CEO",
+          "url": "{{ global.website }}/nosotros/"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "telephone": "{{ global.telefonos.comercial.tel }}",
+            "email": "{{ global.email | trim }}",
+            "areaServed": "ES",
+            "availableLanguage": "es"
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "{{ global.telefonos.oficina.tel }}",
+            "areaServed": "ES",
+            "availableLanguage": "es"
+          }
+        ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Av. Diagonal, 442, 3º 2ª",
-          "addressLocality": "Barcelona",
-          "postalCode": "08037",
-          "addressRegion": "Barcelona",
+          "streetAddress": "{{ global.sedes[0].calle }}",
+          "addressLocality": "{{ global.sedes[0].localidad }}",
+          "postalCode": "{{ global.sedes[0].cp }}",
+          "addressRegion": "{{ global.sedes[0].provincia }}",
           "addressCountry": "ES"
         },
+        "location": [
+          {%- for sede in global.sedes %}
+          {
+            "@type": "Place",
+            "name": "HSG Service {{ sede.nombre }}",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "{{ sede.calle }}",
+              "addressLocality": "{{ sede.localidad }}",
+              "postalCode": "{{ sede.cp }}",
+              "addressRegion": "{{ sede.provincia }}",
+              "addressCountry": "ES"
+            }
+          }{% if not loop.last %},{% endif %}
+          {%- endfor %}
+        ],
         {# Solo perfiles reales que enlazan de vuelta a hsgservice.es. Antes aquí
            iban las portadas de LinkedIn, Instagram y YouTube, que no declaran
            nada. Cuando exista la página de empresa en LinkedIn, se añade aquí. #}
@@ -134,8 +189,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 41.3959,
-          "longitude": 2.1441
+          "latitude": 41.39705,
+          "longitude": 2.16071
         },
         "areaServed": ["Barcelona", "Madrid", "España"],
         "openingHoursSpecification": [
@@ -155,7 +210,45 @@
             "opens": "08:00", "closes": "14:00"
           }
         ]
-      }{% if faq %},
+      },
+      {
+        "@type": "{{ tipoPagina or 'WebPage' }}",
+        "@id": "{{ pageUrl }}#webpage",
+        "url": "{{ pageUrl }}",
+        "name": {{ pageTitle | dump | safe }},
+        "description": {{ pageDescription | dump | safe }},
+        "inLanguage": "es-ES",
+        "isPartOf": { "@id": "{{ global.website }}/#website" },
+        "about": { "@id": "{{ global.website }}/#organization" },
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "{{ pageImage }}" }
+        {%- if fechaCambio %},
+        "dateModified": "{{ fechaCambio | fechaIso }}"{% endif %}
+        {%- if breadcrumbs and breadcrumbs.length %},
+        "breadcrumb": { "@id": "{{ pageUrl }}#breadcrumb" }{% endif %}
+      }{% for p in personas %},
+      {
+        "@type": "Person",
+        "@id": "{{ global.website }}/nosotros/#{{ p.id }}",
+        "name": {{ p.nombre | dump | safe }},
+        "jobTitle": {{ p.cargo | dump | safe }},
+        "description": {{ p.texto | dump | safe }},
+        "worksFor": { "@id": "{{ global.website }}/#organization" }
+      }{% endfor %}{% for c in cursos %},
+      {
+        "@type": "Course",
+        "@id": "{{ pageUrl }}#{{ c.id }}",
+        "name": {{ c.nombre | dump | safe }},
+        "description": {{ c.texto | dump | safe }},
+        "inLanguage": "es-ES",
+        "provider": { "@id": "{{ global.website }}/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "category": "Paid",
+          "price": "{{ c.precio }}",
+          "priceCurrency": "EUR",
+          "url": "{{ pageUrl }}"
+        }
+      }{% endfor %}{% if faq %},
       {
         "@type": "FAQPage",
         "@id": "{{ pageUrl }}#faq",
@@ -175,12 +268,13 @@
         "headline": {{ title | dump | safe }},
         "description": {{ pageDescription | dump | safe }},
         "image": "{{ pageImage }}",
-        "datePublished": "{% if page.date %}{{ page.date.toISOString() }}{% endif %}",
-        "dateModified": "{% if page.date %}{{ page.date.toISOString() }}{% endif %}",
+        "datePublished": "{{ date | fechaIso }}",
+        "dateModified": "{{ fechaCambio | fechaIso }}",
+        "articleSection": {{ categoria | dump | safe }},
         "inLanguage": "es-ES",
         "author": { "@id": "{{ global.website }}/#organization" },
         "publisher": { "@id": "{{ global.website }}/#organization" },
-        "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ pageUrl }}" }
+        "mainEntityOfPage": { "@id": "{{ pageUrl }}#webpage" }
       }{% endif %}{% if breadcrumbs and breadcrumbs.length %},
       {
         "@type": "BreadcrumbList",
@@ -232,21 +326,5 @@
   {% include 'origen-lead.njk' %}
   <script src="/assets/js/ui.js?v={{ activos.ui }}" defer></script>
   {% if global.ga4_id %}<script src="/assets/js/consentimiento.js?v={{ activos.consentimiento }}" defer></script>{% endif %}
-  <script>
-    const handleSubmit = (event) => {
-      event.preventDefault();
-      const myForm = event.target;
-      const formData = new FormData(myForm);
-      fetch("/", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded"
-        },
-        body: new URLSearchParams(formData).toString()
-      })
-        .then(() => console.log("Form successfully submitted"))
-        .catch((error) => alert(error));
-    };
-  </script>
 </body>
 </html>

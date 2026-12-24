@@ -2,14 +2,20 @@
 permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
+{#- lastmod solo sale si la página declara `updated` o `date`. Sin eso no se
+    pone: page.date sería la hora del despliegue, y un lastmod que cambia sin
+    que cambie el contenido enseña a Google a ignorarlo en todo el sitio. -#}
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    {% for page in collections.all %}
-    {% if page.data.metaRobots != "noindex, nofollow" and "/legal/" not in page.url %}
-    <url>
-        <loc>{{ global.website }}{{ page.url | url }}</loc>
-        {% if page.date %}<lastmod>{{ page.date.toISOString() }}</lastmod>{% endif %}
-    </url>
-    {% endif %}
-    {% endfor %}
+{%- for page in collections.all %}
+{%- if page.data.metaRobots != "noindex, nofollow" and "/legal/" not in page.url %}
+  <url>
+    <loc>{{ global.website }}{{ page.url | url }}</loc>
+    {%- set cambio = page.data.updated or page.data.date %}
+    {%- if cambio %}
+    <lastmod>{{ cambio | fechaIso }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endif %}
+{%- endfor %}
 </urlset>

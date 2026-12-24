@@ -66,6 +66,9 @@
   --c-ink-soft:   #46525D;
   --c-ink-mute:   #616C76;
   --c-line:       #E4E9EC;
+  /* Borde de los campos: 3,3:1 sobre blanco. Con --c-line eran 1,2:1 y el
+     campo no se distinguía del fondo (WCAG 1.4.11 pide 3:1). */
+  --c-line-fuerte:#84909A;
   --c-line-soft:  #EFF3F5;
   --c-surface:    #F6F8F9;
   --c-surface-2:  #EAEFF2;
@@ -165,6 +168,11 @@ ul, ol { padding: 0; list-style: none; }
   outline-offset: 2px;
   border-radius: 2px;
 }
+/* Sobre azul oscuro el foco azul se quedaba en 2,2:1; el turquesa da 6,2:1. */
+.on-dark :focus-visible,
+.site-footer :focus-visible,
+.cookies :focus-visible,
+.site-header:not(.is-stuck):not(:has(.site-nav.is-open)) :focus-visible { outline-color: var(--c-accent); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -438,7 +446,9 @@ main > :first-child:not(.hero) { padding-top: calc(var(--header-h) + var(--s-6))
 .nav-toggle { display: none; align-items: center; gap: var(--s-2); margin-left: auto;
   font-weight: 700; font-size: .9375rem; }
 .nav-toggle__bars { display: grid; gap: 4px; }
-.nav-toggle__bars span { display: block; width: 22px; height: 2px; background: var(--c-ink); }
+/* currentColor: sobre el hero el botón es blanco y las barras se quedaban en
+   negro sobre azul marino. */
+.nav-toggle__bars span { display: block; width: 22px; height: 2px; background: currentColor; }
 
 @media (max-width: 1080px) {
   .nav-toggle { display: inline-flex; }
@@ -447,6 +457,8 @@ main > :first-child:not(.hero) { padding-top: calc(var(--header-h) + var(--s-6))
     background: #fff; border-bottom: 1px solid var(--c-line);
     padding: var(--s-5) var(--gutter) var(--s-7);
     display: none; box-shadow: var(--sh-2);
+    /* En un móvil apaisado el menú es más alto que la pantalla */
+    max-height: calc(100dvh - var(--header-h)); overflow-y: auto;
   }
   .site-nav.is-open { display: block; }
   .site-nav ul { flex-direction: column; align-items: stretch; gap: 0; }
@@ -851,6 +863,9 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
    -------------------------------------------------------------------------- */
 .accordion { border-top: 1px solid var(--c-line); }
 .accordion__item { border-bottom: 1px solid var(--c-line); }
+/* El h3 es para que la pregunta cuente como encabezado; el aspecto lo pone el
+   botón que lleva dentro. */
+.accordion__tit { font-size: inherit; letter-spacing: 0; }
 .accordion__head {
   display: flex; align-items: flex-start; gap: var(--s-4);
   width: 100%; padding: var(--s-5) 0;
@@ -876,7 +891,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   min-height: 50px;
   padding: 12px 16px;
   background: #fff;
-  border: 1px solid var(--c-line);
+  border: 1px solid var(--c-line-fuerte);
   border-radius: var(--r-sm);
   color: var(--c-ink);
   transition: border-color .2s var(--ease), box-shadow .2s var(--ease);
@@ -885,7 +900,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
 .input:focus, .textarea:focus, .select select:focus {
   outline: none;
   border-color: var(--c-primary);
-  box-shadow: 0 0 0 3px rgba(10,106,191,.15);
+  box-shadow: 0 0 0 3px rgba(10,106,191,.35);
 }
 .input.is-error, .textarea.is-error, .select select.is-error {
   border-color: var(--c-no);
@@ -900,6 +915,13 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
 .select select { appearance: none; }
 .check { display: flex; align-items: flex-start; gap: var(--s-3); font-size: var(--t-small); }
 .check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--c-primary); flex: none; }
+
+.t-legal { margin-top: var(--s-4); font-size: var(--t-micro); line-height: 1.5; color: var(--c-ink-mute); }
+
+/* Mapa a petición del visitante */
+.mapa { display: grid; justify-items: center; align-content: center; gap: var(--s-4); min-height: 220px; padding: var(--s-6); text-align: center; background: var(--c-surface); border-radius: var(--r-card); }
+.mapa.is-visible { display: block; padding: 0; overflow: hidden; }
+.mapa iframe { display: block; width: 100%; height: 380px; border: 0; }
 
 .form-card { padding: var(--s-8); background: #fff; border-radius: var(--r-card); box-shadow: var(--sh-2); }
 
@@ -961,6 +983,8 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   background: rgba(10,106,191,.10); color: var(--c-primary);
   font-size: var(--t-micro); font-weight: 600; letter-spacing: .02em;
 }
+/* La tarjeta es una columna flex y estiraba la etiqueta a todo el ancho */
+.card .tag, .post-card .tag { align-self: flex-start; }
 
 /* La columna de lectura va centrada. Sin margin-inline:auto quedaba pegada a
    la izquierda de un contenedor de 1366px, con 734px de hueco a la derecha. */
@@ -988,6 +1012,30 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
 .prose table { width: 100%; border-collapse: collapse; font-size: var(--t-small); }
 .prose th, .prose td { padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--c-line); text-align: left; }
 .prose th { background: var(--c-surface); font-weight: 700; }
+/* La tabla se desplaza dentro de su caja en móvil (ver .eleventy.js) */
+.tabla { overflow-x: auto; }
+.tabla table { min-width: 34rem; }
+.tabla th, .tabla td { vertical-align: top; }
+
+/* Respuesta corta al principio de la página ("En resumen:") */
+.resumen {
+  padding: var(--s-5) var(--s-6);
+  background: var(--c-surface);
+  border-left: 4px solid var(--c-primary);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+}
+
+/* Índice del artículo */
+.indice { border: 1px solid var(--c-line); border-radius: var(--r-card); }
+.indice summary { padding: var(--s-4) var(--s-5); font-weight: 700; cursor: pointer; }
+.indice__lista { padding: 0 var(--s-5) var(--s-5); }
+
+/* Servicio relacionado, al final del artículo */
+.oferta { padding: var(--s-7); background: var(--c-surface); border-radius: var(--r-card); }
+.prose > .oferta { margin-top: var(--s-9); }
+.oferta > * + * { margin-top: var(--s-4); }
+.oferta__tit { font-size: var(--t-h4); font-weight: 700; line-height: 1.3; }
+
 .prose hr { border: 0; border-top: 1px solid var(--c-line); margin-block: var(--s-9); }
 
 /* --------------------------------------------------------------------------
@@ -1026,6 +1074,9 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   transition: transform .2s var(--ease);
 }
 .wa-fab:hover { transform: scale(1.06); }
+/* Mientras se ve el aviso de cookies el botón se aparta: en móvil caía encima
+   de «Configurar». consentimiento.js muestra y oculta el aviso con style. */
+body:has(#cookie-banner:not([style*="none"])) .wa-fab { display: none; }
 .wa-fab svg { width: 30px; height: 30px; fill: #fff; }
 .wa-fab svg path { fill: #fff; }
 
@@ -1088,7 +1139,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
 .pick__text { display: block; margin-top: var(--s-2); color: var(--c-ink-soft); }
 .pick:hover .pick__body { border-color: var(--c-primary); }
 .pick input:checked + .pick__body { border-color: var(--c-primary); background: var(--c-surface); }
-.pick input:focus-visible + .pick__body { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.pick input:focus-visible + .pick__body { outline: 3px solid var(--c-primary); outline-offset: 2px; }
 
 /* Lista de documentos */
 .docs { display: flex; flex-direction: column; gap: var(--s-3); margin-top: var(--s-8); }
@@ -1106,7 +1157,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
 .doc__hint { margin-top: 2px; font-size: var(--t-small); color: var(--c-ink-mute); }
 .doc__action { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
 .doc__input { position: absolute; opacity: 0; width: 0; height: 0; }
-.doc__input:focus-visible + label { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.doc__input:focus-visible + label { outline: 3px solid var(--c-primary); outline-offset: 2px; }
 .doc__state { font-size: var(--t-small); color: var(--c-ink-mute); }
 .doc__state--ok { color: var(--c-ok); font-weight: 600; }
 .doc__state--no { color: var(--c-no); font-weight: 600; }
@@ -1367,7 +1418,7 @@ a.card--outline:hover { background: #fff; border-color: var(--c-primary); }
   border-radius: var(--r-pill);
   background: var(--c-primary);
 }
-.sim input[type="range"]:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 4px; }
+.sim input[type="range"]:focus-visible { outline: 3px solid var(--c-primary); outline-offset: 4px; }
 
 .sim__tae { display: flex; align-items: center; gap: var(--s-2); }
 .sim__tae .input { max-width: 7rem; }

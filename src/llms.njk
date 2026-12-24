@@ -18,34 +18,25 @@ Datos clave (los mismos que publica la web):
 
 ## Servicios
 
-- [Financiación para clínicas dentales](https://hsgservice.es/financiacion-para-clinicas/): financiación a pacientes y para la inversión de la clínica, con simulador de cuota.
-- [Central de compras dental](https://hsgservice.es/central-de-compras-dental/): compra agrupada de material, implantes, maquinaria y ortodoncia con la fuerza de más de 360 clínicas.
-- [Implantes dentales a precio de grupo](https://hsgservice.es/departamentos/implantes/): implantes de primeras marcas con descuento de asociado y material de depósito.
-- [Maquinaria y escáneres intraorales](https://hsgservice.es/departamentos/maquinaria/): sillones, TAC, autoclaves y escáneres con condiciones de grupo y financiación.
-- [Ortodoncia invisible](https://hsgservice.es/departamentos/ortodoncia/): alineadores Suresmile a precio de grupo.
-- [Consultoría y gestión de clínicas](https://hsgservice.es/departamentos/coaching/): auditoría, plan de acción y coaching en clínica.
-- [Formación para clínicas dentales](https://hsgservice.es/formacion/): masterclasses de primeras visitas y técnicas de venta.
-- [Clínicas estéticas](https://hsgservice.es/clinicas-esteticas/): los mismos servicios para medicina estética.
-- [Todos los servicios](https://hsgservice.es/departamentos/)
+- [Financiación para clínicas dentales]({{ global.website }}/financiacion-para-clinicas/): financiación a pacientes y para la inversión de la clínica, con simulador de cuota.
+- [Central de compras dental]({{ global.website }}/central-de-compras-dental/): compra agrupada de material, implantes, maquinaria y ortodoncia con la fuerza de más de 360 clínicas.
+- [Implantes dentales a precio de grupo]({{ global.website }}/departamentos/implantes/): implantes de primeras marcas con descuento de asociado y material de depósito.
+- [Maquinaria y escáneres intraorales]({{ global.website }}/departamentos/maquinaria/): sillones, TAC, autoclaves y escáneres con condiciones de grupo y financiación.
+- [Ortodoncia invisible]({{ global.website }}/departamentos/ortodoncia/): alineadores Suresmile a precio de grupo.
+- [Consultoría y gestión de clínicas]({{ global.website }}/departamentos/coaching/): auditoría, plan de acción y coaching en clínica.
+- [Formación para clínicas dentales]({{ global.website }}/formacion/): masterclasses de primeras visitas y técnicas de venta.
+- [Clínicas estéticas]({{ global.website }}/clinicas-esteticas/): los mismos servicios para medicina estética.
+- [Todos los servicios]({{ global.website }}/departamentos/)
 
 ## Guías para clínicas
 
-- [Cómo mejorar la rentabilidad de una clínica dental](https://hsgservice.es/blog/como-aumentar-rentabilidad-clinica-dental/)
-- [Cómo aumentar las primeras visitas de una clínica dental](https://hsgservice.es/blog/como-aumentar-primeras-visitas-clinica-dental/)
-- [Cómo financiar tratamientos dentales a tus pacientes](https://hsgservice.es/blog/financiar-tratamientos-dentales-pacientes/)
-- [Cómo mejorar la aceptación de primeras visitas](https://hsgservice.es/blog/mejorar-aceptacion-primeras-visitas/)
-- [Protocolo de primera visita dental](https://hsgservice.es/blog/protocolo-primera-visita-dental/)
-- [KPIs de una clínica dental](https://hsgservice.es/blog/kpis-clinica-dental/)
-- [Qué es una central de compras dental](https://hsgservice.es/blog/central-de-compras-dental/)
-- [Financiación de maquinaria dental](https://hsgservice.es/blog/financiacion-maquinaria-dental/)
-- [Cuánto cuesta abrir una clínica dental](https://hsgservice.es/blog/cuanto-cuesta-abrir-una-clinica-dental/)
-- [Escáner intraoral para la clínica](https://hsgservice.es/blog/escaner-intraoral-clinica-dental/)
-- [Ortodoncia invisible en la clínica dental](https://hsgservice.es/blog/ortodoncia-invisible-clinica-dental/)
-
+{% for post in collections.post | reverse -%}
+- [{{ post.data.title | safe }}]({{ global.website }}{{ post.url }}): {{ post.data.description | safe }}
+{% endfor %}
 ## Empresa y contacto
 
-- [Quiénes somos](https://hsgservice.es/nosotros/): origen del grupo y equipo.
-- [Date de alta](https://hsgservice.es/tramitar-alta/): documentación para asociar una clínica (autónomo o sociedad) y pasos del alta.
-- [Contacto](https://hsgservice.es/contacta/): formulario, direcciones y horario (lunes a jueves de 8:00 a 14:00 y de 16:00 a 18:00; viernes de 8:00 a 14:00).
+- [Quiénes somos]({{ global.website }}/nosotros/): origen del grupo y equipo.
+- [Date de alta]({{ global.website }}/tramitar-alta/): documentación para asociar una clínica (autónomo o sociedad) y pasos del alta.
+- [Contacto]({{ global.website }}/contacta/): formulario, direcciones y horario (lunes a jueves de 8:00 a 14:00 y de 16:00 a 18:00; viernes de 8:00 a 14:00).
 - Teléfono comercial: {{ global.telefonos.comercial.texto }} · Oficina: {{ global.telefonos.oficina.texto }} y {{ global.telefonos.fijo.texto }}
 - Email: {{ global.email }}

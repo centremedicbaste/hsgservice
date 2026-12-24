@@ -4,7 +4,7 @@ Este documento existe para que nadie «arregle» algo que está decidido a
 propósito. Cada punto dice qué se ve desde fuera, qué se decidió y por qué.
 Si una decisión cambia, se cambia aquí.
 
-Última revisión: 21 de diciembre de 2026.
+Última revisión: 24 de diciembre de 2026.
 
 ## 174 enlaces internos hacia páginas noindex
 
@@ -36,9 +36,11 @@ descriptivo haría que el lector de pantalla leyera dos veces el mismo concepto
 dentro del mismo enlace, que es justo lo que las pautas de accesibilidad piden
 evitar. Son decorativas, y ahora lo dicen.
 
-Ojo: esto **no** aplica a los nueve logos de clínicas del carrusel de la
-portada, que también tienen el `alt` vacío. Esos sí deberían llevar el nombre
-de cada clínica y están pendientes de que HSG los facilite.
+Ojo: esto **no** aplica a los logos de clínicas del carrusel de la portada.
+Desde el 24 de diciembre de 2026 llevan como `alt` el nombre que se lee en cada
+logo. Queda vacío el 7 (`logo-7.webp`), que es un símbolo sin texto: no se ha
+adivinado de qué clínica es. La segunda pasada del carrusel sigue vacía porque
+es una copia para que el bucle no tenga corte.
 
 ## La home pesa 1.160 KB en escritorio y 152 KB en móvil
 
@@ -89,3 +91,59 @@ credibilidad al bloque entero. Instagram (`@hsgservice`) y Facebook
 (`@hsgservice11`) existen y enlazan de vuelta al sitio, que es lo que hace
 válido un `sameAs`. Cuando exista la página de empresa en LinkedIn se añade su
 URL en `src/_data/global.json` y una línea en `src/_includes/base.njk`.
+
+## La fecha de una página solo cambia si cambia el contenido
+
+**Qué se ve.** Varias páginas llevan `updated` en el front matter y el sitemap
+no usa la fecha de compilación.
+
+**Qué se decidió.** `lastmod`, `dateModified` y el «Actualizado el…» del blog
+salen de `updated` y, si falta, de `date`. Se cambia a mano al tocar el texto.
+
+**Por qué.** Con la fecha de compilación, todas las URLs decían haber cambiado en
+cada despliegue. Google ignora el `lastmod` de un sitio cuando comprueba que no
+es fiable. Lo que se paga: hay que acordarse de ponerla.
+
+## `/site/` lleva noindex y no está bloqueada en robots.txt
+
+**Por qué.** Antes estaba bloqueada en robots.txt **y** con `noindex`. Un robot
+que no puede entrar en la página no llega a leer el `noindex`, así que las dos
+cosas juntas se anulan.
+
+## hsgservice.netlify.app redirige al dominio
+
+**Por qué.** El subdominio servía una copia entera del sitio con código 200. La
+canónica ya apuntaba bien, pero eso es una sugerencia y un 301 no. Las vistas
+previas de Netlify usan otro host y no se ven afectadas.
+
+## El mapa de contacto se carga al pulsar
+
+**Por qué.** El iframe de Google Maps comunica la IP del visitante y puede poner
+cookies antes de que haya aceptado nada. Las tres sedes tienen dirección en
+texto y enlace «Cómo llegar», así que nadie se queda sin la información.
+
+## La CSP solo cubre cuatro directivas
+
+**Qué se ve.** `Content-Security-Policy` declara `base-uri`, `object-src`,
+`frame-ancestors` y `form-action`, y no `script-src`.
+
+**Por qué.** El CSS, la configuración de medición y los datos estructurados van
+incrustados en el HTML, y Tag Manager puede inyectar etiquetas. Una `script-src`
+con `unsafe-inline` no protege de nada, y sin él rompería la medición. Las
+cuatro que hay son las que protegen sin romper nada.
+
+## Las landings de servicio no dan precios ni porcentajes de ahorro
+
+**Qué se ve.** Implantes, maquinaria, ortodoncia y consultoría explican cómo
+calcular el ahorro, pero no dicen cuánto es.
+
+**Por qué.** Son compromisos comerciales y HSG no los ha confirmado. Se publica
+la fórmula para que cada clínica la haga con sus facturas. Si HSG facilita datos
+reales, son lo primero que conviene añadir: es lo que más citan los buscadores
+con IA.
+
+## Ortodoncia, implantes y contacto dicen que HSG no trata pacientes
+
+**Por qué.** En tres meses hubo 278 impresiones de consultas de paciente y cero
+clics. Decirlo claro evita formularios que HSG no puede atender y le dice al
+buscador para quién es la página.

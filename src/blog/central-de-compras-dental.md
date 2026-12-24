@@ -2,6 +2,7 @@
 title: "Qué es una central de compras dental y cómo ahorra tu clínica"
 subtitle: Compra agrupada de material, implantes y maquinaria
 date: 2026-06-18
+updated: 2026-12-24
 description: "Una central de compras dental agrupa el volumen de muchas clínicas para lograr mejores precios en material, implantes y maquinaria. Así funciona."
 eleventyComputed:
   metaTitle: "Qué es una central de compras dental | HSG Service"
@@ -22,6 +23,7 @@ faq:
   - q: "¿Qué debo comprobar antes de asociarme?"
     a: "Cuatro cosas: si hay exclusividad, si hay volumen mínimo, qué incluye exactamente la cuota, y con cuántas clínicas se negocia realmente. El número de socios es lo que determina el poder de negociación, así que conviene preguntarlo de forma explícita."
 ---
+**En resumen:** una central de compras dental agrupa el volumen de muchas clínicas para negociar en su nombre con los proveedores de material, implantes y maquinaria. No vende, como hace un depósito: negocia. A una clínica pequeña le compensa si el ahorro anual en sus facturas supera la cuota, y antes de entrar conviene comprobar que no haya exclusividad ni volumen mínimo.
 
 ## ¿Qué es una central de compras dental?
 ___
@@ -81,6 +83,8 @@ No todas las centrales funcionan igual. Antes de asociarte, pregunta:
 - **¿Qué incluye la cuota?** Algunas centrales solo negocian compras; otras incluyen financiación, formación y gestión.
 - **¿Con cuántas clínicas se negocia?** Es el dato que determina el poder real de negociación. Si no te lo dicen con claridad, es una señal.
 - **¿Puedo salir?** Y en qué condiciones.
+
+Si estás comparando este modelo con el de una cadena, lo tratamos en [franquicia dental o grupo de compra](/blog/franquicia-dental-o-grupo-de-compra/).
 
 ### ¿Le compensa a una clínica pequeña?
 

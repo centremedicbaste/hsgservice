@@ -18,6 +18,8 @@ ilustracion: maquinaria
 imagemini: /assets/static/departamentos/mini-maquinaria.webp
 imageAlt: Maquinaria dental y escáneres intraorales para clínicas
 duracion: 30 minutos
+consulta: Maquinaria y escáneres
+updated: 2026-12-24
 faq:
   - q: "¿Qué maquinaria dental puedo adquirir con HSG Service?"
     a: "Ofrecemos escáneres intraorales, sillones dentales, TAC dental y autoclaves de última generación, a precios especiales para asociados y con financiación asequible."
@@ -25,32 +27,52 @@ faq:
     a: "Sí. Nuestros socios pueden renovar y digitalizar su maquinaria con una financiación asequible, sin necesidad de asumir una gran inversión inicial."
   - q: "¿Por qué digitalizar la clínica con un escáner intraoral?"
     a: "El escáner intraoral agiliza los tratamientos, reduce las visitas del paciente y aporta autonomía y rapidez. La digitalización es hoy una herramienta de trabajo y de marketing que mejora la rentabilidad de la clínica."
+  - q: "¿Es mejor comprar, leasing o renting para un equipo dental?"
+    a: "Depende de cuánto tiempo vayas a usarlo. El préstamo encaja si quieres quedarte el equipo muchos años, el leasing deja una opción de compra al final y el renting tiene sentido en tecnología que envejece rápido. El tratamiento fiscal cambia en cada caso, así que consúltalo con tu asesoría."
+  - q: "¿Qué hay que tramitar para instalar un TAC o un equipo de rayos X dental?"
+    a: "La instalación de rayos X de diagnóstico se declara ante la comunidad autónoma y no puede ponerse en marcha hasta que se notifique su inscripción en el registro, según el Real Decreto 1085/2009. Cuenta con ese plazo antes de citar pacientes."
 ---
-## Digitaliza y mejora los procesos de tu clínica
+**En resumen:** los socios de HSG Service compran escáneres intraorales, sillones, TAC y autoclaves con precio especial de asociado y pueden financiarlos en cuotas. Así renuevan el equipamiento de la clínica sin pagar toda la inversión de golpe y sin negociar solos con cada fabricante.
 
-___
+## Qué equipos puedes renovar
 
-Nuestros socios pueden **renovar la maquinaria dental** a precios competitivos y con una **financiación asequible**. Precios especiales para asociados de HSG Service en:
-
-- **Escáneres intraorales**
-- **Sillones dentales**
-- **TAC dental**
-- **Autoclave**
+| Equipo | Qué aporta a la clínica | Qué preguntar antes de comprar |
+|---|---|---|
+| **Escáner intraoral** | Menos repeticiones de impresión y pacientes que ven su boca en pantalla | Si exporta en formatos abiertos y qué cuesta la licencia cada año |
+| **Sillón dental** | Ergonomía del equipo y comodidad del paciente | Plazo de reparación y disponibilidad de recambios |
+| **TAC dental** | Diagnóstico de implantes sin derivar al paciente | Campo de visión que necesitas y trámites de la instalación |
+| **Autoclave** | Esterilización sin parones de agenda | Capacidad por ciclo, duración del ciclo y servicio técnico |
 
 ![Maquinaria dental de última generación](/assets/static/maquinaria/maquinaria-11.webp)
 
-### De la clínica analógica a la clínica digital
+## Cómo saber si un equipo se paga solo
 
-Con el **escáner intraoral** tomas contacto con la primera herramienta que abre un sinfín de posibilidades. Consigue el flujo digital de tu clínica dental siendo socio de HSG Service.
+No mires el folleto, mira tu agenda. Antes de pedir precio, responde a tres preguntas:
 
-{% br %}
+1. **¿Cuántas veces al mes lo usarías?** Cuenta los casos reales del último año, no los que esperas tener.
+2. **¿Qué gasto o qué derivación te quita?** Impresiones repetidas, visitas de ajuste, pacientes que mandas a hacerse un TAC fuera.
+3. **¿Qué cuota puedes pagar en un mes flojo?** Si solo encaja en un mes bueno, el equipo todavía no toca.
+
+Con esos tres datos puedes comparar la cuota mensual con lo que el equipo ahorra o genera.
+
 ![Escáner intraoral en la clínica dental](/assets/static/maquinaria/maquinaria-3.webp)
-{% br %}
 
-### La rentabilidad de la clínica está en el tiempo de tratamiento
+## Comprar, leasing o renting
 
-**La rapidez, la autonomía** y las menores visitas del paciente hacen que la digitalización sea hoy una herramienta de trabajo y de marketing: el paciente percibe que su tratamiento lo realizan profesionales con las mejores máquinas de última generación, en tiempo récord.
+| Opción | De quién es el equipo | Cuándo encaja |
+|---|---|---|
+| **Préstamo** | Tuyo desde el principio | Equipos que vas a usar muchos años |
+| **Leasing** | De la entidad, con opción de compra al final | Equipamiento de vida larga |
+| **Renting** | De la empresa de renting; lo devuelves o lo renuevas | Tecnología que envejece rápido |
+
+Lo desarrollamos en la guía de [financiación de maquinaria dental](/blog/financiacion-maquinaria-dental/). Las condiciones del grupo están en [financiación para clínicas dentales](/financiacion-para-clinicas/).
+
+## El precio de compra no es el coste total
+
+Pide siempre por escrito lo que vas a pagar durante toda la vida del equipo: licencias de software, mantenimiento, consumibles, formación del equipo e instalación. Una oferta más barata puede salir más cara si la licencia anual sube o si el servicio técnico tarda una semana.
+
+## Qué cambia al digitalizar la clínica
+
+La rentabilidad de la digitalización está en el **tiempo de tratamiento**. Menos visitas por caso y menos ajustes dejan hueco en la agenda, y el paciente entiende mejor lo que necesita cuando lo ve en pantalla. En [escáner intraoral: ventajas y cómo elegirlo](/blog/escaner-intraoral-clinica-dental/) explicamos cómo elegirlo y qué preparar antes de que llegue.
 
 ![Resultado de la digitalización de la clínica dental](/assets/static/maquinaria/maquinaria-4.webp)
-
-> 📖 Artículos relacionados: [Escáner intraoral: ventajas y cómo elegirlo](/blog/escaner-intraoral-clinica-dental/) · [Financiación de maquinaria dental](/blog/financiacion-maquinaria-dental/)

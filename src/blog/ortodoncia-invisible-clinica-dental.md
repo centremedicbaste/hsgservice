@@ -2,6 +2,7 @@
 title: "Ortodoncia invisible: por qué ofrecerla en tu clínica dental"
 subtitle: Un tratamiento estético y rentable muy demandado
 date: 2026-07-02
+updated: 2026-12-24
 description: "La ortodoncia invisible es de los tratamientos más demandados y rentables. Por qué ofrecer alineadores en tu clínica y cómo hacerlo a precio de grupo."
 eleventyComputed:
   metaTitle: "Ortodoncia invisible para tu clínica dental"
@@ -22,6 +23,8 @@ faq:
   - q: "¿Puedo financiar la ortodoncia invisible a mis pacientes?"
     a: "Sí, y es muy recomendable por el importe medio del tratamiento. Con la financiación del grupo puedes presentar el caso en cuota mensual, con plazos de 3 a 72 meses, y cobrar la liquidación en 24-48 horas sin asumir el riesgo de impago."
 ---
+**En resumen:** ofrecer ortodoncia invisible atrae a adultos que no quieren brackets y ocupa poco tiempo de sillón por caso. Para empezar hacen falta criterio para elegir casos, registros de calidad, un proveedor con soporte y un protocolo para presentarla. El margen depende sobre todo de lo que pagas por los alineadores.
+
 La **ortodoncia invisible** con alineadores se ha convertido en uno de los tratamientos más solicitados en la odontología privada. Es estética, cómoda y prácticamente imperceptible, y eso ha abierto la puerta a un paciente que durante años se quedó fuera: el adulto que necesitaba ortodoncia pero no estaba dispuesto a llevar brackets.
 
 Para la clínica es, además, un tratamiento de **alto valor y bajo tiempo de sillón**. Esa combinación es poco frecuente, y es la razón por la que conviene mirarlo con atención aunque hoy no lo ofrezcas.

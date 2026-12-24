@@ -2,6 +2,7 @@
 title: "Franquicia dental o grupo de compra: qué cedes en cada caso"
 subtitle: La misma promesa de precio, dos precios muy distintos
 date: 2026-12-21
+updated: 2026-12-24
 description: "Franquicia dental o grupo de compra: qué cede la clínica en cada modelo, qué gana y cómo decidir sin quedarte atado a una marca que no es tuya."
 eleventyComputed:
   metaTitle: "Franquicia dental o grupo de compra: qué cedes"
@@ -22,6 +23,8 @@ faq:
   - q: "¿Puedo estar en un grupo de compra y seguir siendo independiente?"
     a: "Sí, y es exactamente el motivo por el que existe el modelo. Asociarse a un grupo de compra no cambia la titularidad, ni la forma jurídica, ni la gestión de la clínica: solo cambia el precio al que compras."
 ---
+**En resumen:** una franquicia dental te da marca, protocolos y proveedores a cambio de tu nombre, un canon y un contrato con permanencia. Un grupo de compra solo negocia precios: la clínica mantiene su marca y decide a quién compra. Si tu problema es que compras caro, basta el grupo; si quieres que te den el negocio decidido, eso es la franquicia.
+
 Una clínica independiente que mira los números al cerrar el año suele llegar a la misma conclusión: compra peor que la cadena que tiene tres calles más allá. A partir de ahí se abre una decisión que mucha gente toma deprisa, porque las dos opciones prometen lo mismo —comprar mejor— y cuestan cosas muy distintas.
 
 Este artículo compara los dos modelos por lo que de verdad los separa: **qué cedes en cada uno**.
@@ -83,7 +86,7 @@ Da igual a qué modelo te estés acercando: estas cinco preguntas separan una of
 4. **¿El descuento llega íntegro a mi clínica?** Pregunta quién factura y quién cobra el rappel.
 5. **¿Qué pasa con mi marca?** Si deja de ser tuya, lo que estás valorando no es una forma de comprar mejor: es un cambio de modelo de negocio.
 
-## En resumen
+## Qué elegir según tu problema
 
 Si tu problema es el precio de compra, un grupo de compra lo resuelve sin que cambie nada más en tu clínica. Si lo que buscas es que alguien te lleve el negocio entero, una franquicia te lo da, pero el precio no es la cuota: es tu nombre, tus proveedores y tu capacidad de decidir.
 

@@ -2,6 +2,7 @@
 title: "Protocolo de primera visita dental: guía paso a paso"
 subtitle: Las 7 fases de una primera visita que cierra
 date: 2026-07-20
+updated: 2026-12-24
 description: "Protocolo de primera visita dental paso a paso: desde la llamada inicial hasta el seguimiento. Las 7 fases que determinan si el paciente acepta el tratamiento."
 eleventyComputed:
   metaTitle: "Protocolo de primera visita dental paso a paso"
@@ -20,6 +21,8 @@ faq:
   - q: "¿Conviene llamar a los pacientes que no cerraron?"
     a: "Sí, y es de las acciones con mejor retorno que tiene una clínica. Buena parte de los pacientes que dijeron que se lo pensarían no dijeron que no: simplemente nadie volvió a contactarles."
 ---
+**En resumen:** un protocolo de primera visita dental tiene siete fases: llamada, recepción, entrevista, exploración, presentación del plan, precio y formas de pago, y seguimiento. Funciona si todo el equipo lo sigue igual. Los dos pasos que más se descuidan son hablar con el paciente antes de explorarle y volver a llamar a quien no decidió ese día.
+
 La diferencia entre una clínica con un 40% de aceptación y otra con un 80% rara vez está en el precio: está en **tener un protocolo de primera visita** y en que todo el equipo lo siga igual. Este es el guion, fase por fase.
 
 ## Fase 1 — La llamada: la primera visita empieza antes de la visita

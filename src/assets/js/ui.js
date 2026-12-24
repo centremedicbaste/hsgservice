@@ -18,6 +18,29 @@
     });
   }
 
+  /* Escape cierra el menú y devuelve el foco al botón que lo abrió */
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" || !nav || !nav.classList.contains("is-open")) return;
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.focus();
+  });
+
+  /* Mapa a petición: hasta que se pulsa no sale nada hacia Google */
+  document.querySelectorAll("[data-mapa]").forEach(function (caja) {
+    var boton = caja.querySelector("button");
+    if (!boton) return;
+    boton.addEventListener("click", function () {
+      var marco = document.createElement("iframe");
+      marco.src = caja.getAttribute("data-mapa");
+      marco.title = caja.getAttribute("data-mapa-titulo") || "Mapa";
+      caja.textContent = "";
+      caja.classList.add("is-visible");
+      caja.appendChild(marco);
+      marco.focus();
+    });
+  });
+
   /* Acordeón (FAQ y módulos) ---------------------------------------------- */
   document.querySelectorAll(".accordion__head").forEach(function (head) {
     head.addEventListener("click", function () {
